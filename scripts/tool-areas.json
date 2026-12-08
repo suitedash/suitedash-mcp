@@ -7,6 +7,7 @@
     "apply_auto_template": "CRM",
     "read_automations": "Checklists and flows",
     "change_automations": "Checklists and flows",
+    "read_auto_template": "Checklists and flows",
     "change_auto_template": "Checklists and flows",
     "reuse_automation_set": "Checklists and flows",
     "link_text_number_to_contact": "Messaging",
