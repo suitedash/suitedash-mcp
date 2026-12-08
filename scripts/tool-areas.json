@@ -1,6 +1,6 @@
 {
   "comment": "Groups tools into areas for TOOLS.md. names pins one tool to an area; otherwise the first entry in areas whose pattern matches the tool name wins, so that list is in matching order. A tool nothing matches goes under Other. display is the order the areas appear in TOOLS.md.",
-  "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Expenses", "Documents and signatures", "Support", "Marketing", "Forms", "Checklists and flows", "Courses", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Appointments and reminders", "Messaging", "Branding", "Portal pages and dashboards", "Custom fields", "Reputation", "Talk", "Community", "Watches", "Account settings"],
+  "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Expenses", "Documents and signatures", "Support", "Marketing", "Forms", "Checklists and flows", "Courses", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Appointments and reminders", "Messaging", "Branding", "Portal pages and dashboards", "Knowledge base", "Custom fields", "Reputation", "Talk", "Community", "Watches", "Account settings"],
   "names": {
     "claim_web_address": "Account settings",
     "request_client_approval": "Talk",
@@ -31,6 +31,7 @@
     { "area": "Checklists and flows", "patterns": ["checklist", "flow"] },
     { "area": "Skills", "patterns": ["skill"] },
     { "area": "Silos", "patterns": ["silo"] },
+    { "area": "Knowledge base", "patterns": ["_kb_", "knowledge_base"] },
     { "area": "Forms", "patterns": ["_forms?(_|$)"] },
     { "area": "Custom fields", "patterns": ["custom_field"] },
     { "area": "Deals", "patterns": ["deal", "pipeline"] },
