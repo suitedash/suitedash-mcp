@@ -10,6 +10,8 @@
     "remove_branding_template": "Branding",
     "save_report": "Reports",
     "build_from_list": "Checklists and flows",
+    "run_confirmed_build_plan": "Checklists and flows",
+    "create_automation_email": "Marketing",
     "create_automation": "Checklists and flows",
     "create_schedule": "Checklists and flows",
     "create_accumulating_generator": "Invoicing and payments",
