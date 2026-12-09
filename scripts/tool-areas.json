@@ -26,6 +26,13 @@
     "create_landing_page": "Marketing",
     "create_meeting_generator": "Appointments and reminders",
     "set_start_page": "Portal pages and dashboards",
+    "read_start_page": "Portal pages and dashboards",
+    "find_menu_items": "Portal pages and dashboards",
+    "create_menu_item": "Portal pages and dashboards",
+    "update_menu_item": "Portal pages and dashboards",
+    "delete_menu_item": "Portal pages and dashboards",
+    "reorder_menu_items": "Portal pages and dashboards",
+    "create_price_bump": "Invoicing and payments",
     "create_tag": "Account settings"
   },
   "areas": [
