@@ -22,7 +22,7 @@
     {
       "name": "act_on_timers",
       "title": "Update Several Timers",
-      "description": "Asks the person to confirm in the app before it acts. Complete, pause, resume, delete, restore or move several timers to other work at once; each skipped one says why.",
+      "description": "Asks the person to confirm in the app before it acts. Complete, pause, resume, stop, delete, restore or move one or more timers to other work; each skipped one says why.",
       "annotations": {
         "title": "Update Several Timers",
         "readOnlyHint": false,
@@ -32,27 +32,27 @@
       }
     },
     {
+      "name": "activate_automation_email",
+      "title": "Activate Automation Email",
+      "description": "Asks the person to confirm in the app before it acts. Activate a draft automation email so it can be sent; emails no one; an active one is left as it is.",
+      "annotations": {
+        "title": "Activate Automation Email",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "activate_company",
       "title": "Activate Company",
-      "description": "Asks the person to confirm in the app before it acts. Bring an inactive company back with the primary contact you name, as its page does; it can email them.",
+      "description": "Asks the person to confirm in the app before it acts. Bring back an inactive company with the primary contact you name, or several with their last ones; it can email them.",
       "annotations": {
         "title": "Activate Company",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
-      }
-    },
-    {
-      "name": "activate_email_cannon",
-      "title": "Activate Email Cannon Template",
-      "description": "Asks the person to confirm in the app before it acts. Activate a draft Email Cannon, a saved email template, so it can be sent; emails no one; an active one is left as it is.",
-      "annotations": {
-        "title": "Activate Email Cannon Template",
-        "readOnlyHint": false,
-        "destructiveHint": true,
-        "idempotentHint": true,
-        "openWorldHint": false
       }
     },
     {
@@ -70,7 +70,7 @@
     {
       "name": "add_audience_drip",
       "title": "Add Audience Drip",
-      "description": "Asks the person to confirm in the app before it acts. Add an email drip, or an action drip that runs automations, to an audience, sent a set time after (or before) its date.",
+      "description": "Asks the person to confirm in the app before it acts. Add an email drip to an audience, sent a set time after (or before) its date.",
       "annotations": {
         "title": "Add Audience Drip",
         "readOnlyHint": false,
@@ -82,7 +82,7 @@
     {
       "name": "add_company_tag",
       "title": "Add Company Tag",
-      "description": "Asks the person to confirm in the app before it acts. Give a company one or more tags (labels) by name, keeping the tags it has; a tag the account lacks is made.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Give a company one or more tags (labels) by name, keeping the tags it has; a tag the account lacks is made.",
       "annotations": {
         "title": "Add Company Tag",
         "readOnlyHint": false,
@@ -94,7 +94,7 @@
     {
       "name": "add_contact_tag",
       "title": "Add Contact Tag",
-      "description": "Asks the person to confirm in the app before it acts. Give a contact one or more tags (labels) by name, keeping the tags it has; a tag the account lacks is made.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Give a contact one or more tags (labels) by name, keeping the tags it has; a tag the account lacks is made.",
       "annotations": {
         "title": "Add Contact Tag",
         "readOnlyHint": false,
@@ -166,7 +166,7 @@
     {
       "name": "add_staff_to_team",
       "title": "Add Staff to Team",
-      "description": "Asks the person to confirm in the app before it acts. Add one staff member to a team by staff user ID and team ID. Members gain access to what the team can reach.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Add one staff member to a team by staff user ID and team ID. Members gain access to what the team can reach.",
       "annotations": {
         "title": "Add Staff to Team",
         "readOnlyHint": false,
@@ -202,7 +202,7 @@
     {
       "name": "add_task_follower",
       "title": "Add Task Follower",
-      "description": "Asks the person to confirm in the app before it acts. Add an eligible person to a task by user ID. Followers receive the task's comments.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Add an eligible person to a task by user ID. Followers receive the task's comments.",
       "annotations": {
         "title": "Add Task Follower",
         "readOnlyHint": false,
@@ -226,7 +226,7 @@
     {
       "name": "add_time_entry",
       "title": "Add Time Entry",
-      "description": "Asks the person to confirm in the app before it acts. Add a stretch to a timer, finished or billed too; start and end are required, and a running timer is refused.",
+      "description": "Asks the person to confirm in the app before it acts. Add a stretch to a timer, finished or billed too; start and end are required, and a counting timer is refused.",
       "annotations": {
         "title": "Add Time Entry",
         "readOnlyHint": false,
@@ -284,6 +284,18 @@
       }
     },
     {
+      "name": "apply_deal_generator",
+      "title": "Apply Deal Generator",
+      "description": "Asks the person to confirm in the app before it acts. Create one deal for a contact from a deal generator's settings, in the generator's pipeline and stage.",
+      "annotations": {
+        "title": "Apply Deal Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "apply_drip_sequence",
       "title": "Apply Drip Sequence",
       "description": "Asks the person to confirm in the app before it acts. Add a saved drip sequence's drips to an audience, or replace the audience's drips with them; members start getting them.",
@@ -301,6 +313,18 @@
       "description": "Asks the person to confirm in the app before it acts. Apply one of the account's task templates to a project, dated from a chosen day.",
       "annotations": {
         "title": "Apply Task Template to Project",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "apply_proposal_generator",
+      "title": "Apply Proposal Generator",
+      "description": "Asks the person to confirm in the app before it acts. Make one Proposal for a contact from a Proposal Generator, assigned to the contact's portal login.",
+      "annotations": {
+        "title": "Apply Proposal Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -502,7 +526,7 @@
     {
       "name": "bill_timer",
       "title": "Bill Timer",
-      "description": "Asks the person to confirm in the app before it acts. Bill time from one timer using its pricing preview. A changed price or billing selection prevents billing.",
+      "description": "Asks the person to confirm in the app before it acts. Bill one timer's time as its pricing preview showed, whole sittings per rate; a changed price or selection prevents it.",
       "annotations": {
         "title": "Bill Timer",
         "readOnlyHint": false,
@@ -514,21 +538,9 @@
     {
       "name": "bill_timers",
       "title": "Bill Several Timers",
-      "description": "Asks the person to confirm in the app before it acts. Bill multiple timers on one document using their pricing preview. A changed price or selection prevents billing.",
+      "description": "Asks the person to confirm in the app before it acts. Bill several timers onto one document as their preview showed, whole sittings per rate; a changed price prevents it.",
       "annotations": {
         "title": "Bill Several Timers",
-        "readOnlyHint": false,
-        "destructiveHint": true,
-        "idempotentHint": false,
-        "openWorldHint": true
-      }
-    },
-    {
-      "name": "build_from_list",
-      "title": "Create Build",
-      "description": "Asks the person to confirm in the app before it acts. Build a finished list of pieces, each by its own tool, reusing ones that exist, once the account owner confirms it.",
-      "annotations": {
-        "title": "Create Build",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -556,6 +568,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "bulk_edit_follow_ups",
+      "title": "Update Several Follow-Ups",
+      "description": "Asks the person to confirm in the app before it acts. Set the contact, host, visibility, date, time, length or category of several follow-ups, as the list's Bulk Edit does.",
+      "annotations": {
+        "title": "Update Several Follow-Ups",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
@@ -598,12 +622,24 @@
     {
       "name": "change_audience_drip",
       "title": "Update Audience Drip",
-      "description": "Asks the person to confirm in the app before it acts. Change an audience drip's name, timing, email words or automations, or pause or un-pause it (only the fields you name).",
+      "description": "Asks the person to confirm in the app before it acts. Change an audience drip's name, timing or email words, or pause or un-pause it (only the fields you name).",
       "annotations": {
         "title": "Update Audience Drip",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "change_deal_automations",
+      "title": "Update Deal Automations",
+      "description": "Asks the person to confirm in the app before it acts. Add, change, switch off or on, remove or reorder the automation steps of a deal stage, a deal or a deal generator. Every automation step it can add or change is listed under operations, in action, and each step's fields in settings.",
+      "annotations": {
+        "title": "Update Deal Automations",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
@@ -844,6 +880,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_automation_email",
+      "title": "Create Automation Email",
+      "description": "Asks the person to confirm in the app before it acts. Create a reusable email that automations send, as a draft or ready for automations. Sends nothing.",
+      "annotations": {
+        "title": "Create Automation Email",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
         "openWorldHint": false
       }
     },
@@ -892,13 +940,13 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
-        "openWorldHint": false
+        "openWorldHint": true
       }
     },
     {
       "name": "create_company",
       "title": "Create Company",
-      "description": "Asks the person to confirm in the app before it acts. Add a company to the CRM. Needs an existing contact to represent it.",
+      "description": "Asks the person to confirm in the app before it acts. Add a company to the CRM, represented by an existing contact, or import an attached CSV file of companies.",
       "annotations": {
         "title": "Create Company",
         "readOnlyHint": false,
@@ -910,7 +958,7 @@
     {
       "name": "create_contact",
       "title": "Create Contact",
-      "description": "Asks the person to confirm in the app before it acts. Add a person to the CRM, at an existing company when the person names one.",
+      "description": "Asks the person to confirm in the app before it acts. Add a person to the CRM, at an existing company when the person names one, or import an attached CSV of contacts.",
       "annotations": {
         "title": "Create Contact",
         "readOnlyHint": false,
@@ -958,7 +1006,7 @@
     {
       "name": "create_deal",
       "title": "Create Deal",
-      "description": "Asks the person to confirm in the app before it acts. Add a new sales deal (opportunity) for a contact in a pipeline: its value, expected close and stage.",
+      "description": "Asks the person to confirm in the app before it acts. Add a new sales deal (opportunity) for a contact in a pipeline: its value, expected close and stage. Every automation step it can add is listed under automations, in action, and each step's fields in data.",
       "annotations": {
         "title": "Create Deal",
         "readOnlyHint": false,
@@ -970,7 +1018,7 @@
     {
       "name": "create_deal_generator",
       "title": "Create Deal Generator",
-      "description": "Asks the person to confirm in the app before it acts. Create a Deal Generator: a reusable deal template with a set amount, currency, pipeline and stage. Opens no deal.",
+      "description": "Asks the person to confirm in the app before it acts. Create a Deal Generator: a reusable deal template with a set amount, currency, pipeline and stage. Opens no deal. Every automation step it can add is listed under automations, in action, and each step's fields in data.",
       "annotations": {
         "title": "Create Deal Generator",
         "readOnlyHint": false,
@@ -1006,21 +1054,9 @@
     {
       "name": "create_drip_sequence",
       "title": "Create Drip Sequence",
-      "description": "Asks the person to confirm in the app before it acts. Create a drip sequence: emails or automations run before or after a person's audience date. Emails nobody until applied.",
+      "description": "Asks the person to confirm in the app before it acts. Create a drip sequence: emails sent before or after a person's audience date. Emails nobody until applied.",
       "annotations": {
         "title": "Create Drip Sequence",
-        "readOnlyHint": false,
-        "destructiveHint": true,
-        "idempotentHint": false,
-        "openWorldHint": false
-      }
-    },
-    {
-      "name": "create_email_cannon",
-      "title": "Create Email Cannon",
-      "description": "Asks the person to confirm in the app before it acts. Create an Email Cannon, a reusable email automations send, as a draft or ready for automations. Sends nothing.",
-      "annotations": {
-        "title": "Create Email Cannon",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -1112,11 +1148,11 @@
       }
     },
     {
-      "name": "create_flow_cannon",
-      "title": "Create FLOW Cannon",
-      "description": "Asks the person to confirm in the app before it acts. Create a FLOW Cannon: a reusable email giving each recipient their own link to FLOWs. Sends nothing.",
+      "name": "create_flow_link_email",
+      "title": "Create FLOW Link Email",
+      "description": "Asks the person to confirm in the app before it acts. Create a reusable email giving each recipient their own link to FLOWs. Sends nothing.",
       "annotations": {
-        "title": "Create FLOW Cannon",
+        "title": "Create FLOW Link Email",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -1168,15 +1204,15 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
-        "openWorldHint": false
+        "openWorldHint": true
       }
     },
     {
-      "name": "create_form_cannon",
-      "title": "Create Form Cannon",
-      "description": "Asks the person to confirm in the app before it acts. Create a Form Cannon: a reusable email giving each recipient their own link to forms. Sends nothing.",
+      "name": "create_form_link_email",
+      "title": "Create Form Link Email",
+      "description": "Asks the person to confirm in the app before it acts. Create a reusable email giving each recipient their own link to forms. Sends nothing.",
       "annotations": {
-        "title": "Create Form Cannon",
+        "title": "Create Form Link Email",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -1220,6 +1256,42 @@
       }
     },
     {
+      "name": "create_kb_article",
+      "title": "Create Knowledge Base Article",
+      "description": "Asks the person to confirm in the app before it acts. Create a knowledge base (help center) article as a draft or published: a title and optional summary, base and category.",
+      "annotations": {
+        "title": "Create Knowledge Base Article",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "create_kb_template",
+      "title": "Create Article Template",
+      "description": "Start a new, untitled knowledge base article template holding one text block.",
+      "annotations": {
+        "title": "Create Article Template",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_knowledge_base",
+      "title": "Create Knowledge Base",
+      "description": "Asks the person to confirm in the app before it acts. Create a knowledge base (help center) with a name, and optionally its address and description.",
+      "annotations": {
+        "title": "Create Knowledge Base",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_landing_page",
       "title": "Create Landing Page",
       "description": "Asks the person to confirm in the app before it acts. Create a landing page with blocks, address, search settings and look, as a draft or published. Emails nobody.",
@@ -1228,7 +1300,7 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
-        "openWorldHint": false
+        "openWorldHint": true
       }
     },
     {
@@ -1316,6 +1388,18 @@
       }
     },
     {
+      "name": "create_price_bump",
+      "title": "Create Price Bump",
+      "description": "Asks the person to confirm in the app before it acts. Add a price bump: a one-time extra offered at checkout and in proposals beside the Items it is offered with.",
+      "annotations": {
+        "title": "Create Price Bump",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_project",
       "title": "Create Project",
       "description": "Asks the person to confirm in the app before it acts. Start a project for a client. Dates are written the way this account writes them.",
@@ -1354,7 +1438,7 @@
     {
       "name": "create_proposal_generator",
       "title": "Create Proposal Generator",
-      "description": "Asks the person to confirm in the app before it acts. Create a proposal generator: written pages, a Choose Items block of Items and the editor's options. Sends nothing.",
+      "description": "Asks the person to confirm in the app before it acts. Create a proposal generator: written pages, its value and options, draft or Open. Sends nothing.",
       "annotations": {
         "title": "Create Proposal Generator",
         "readOnlyHint": false,
@@ -1390,7 +1474,7 @@
     {
       "name": "create_recurring_task",
       "title": "Create Recurring Task",
-      "description": "Asks the person to confirm in the app before it acts. Raise a new task that repeats every so often (daily, weekly, monthly or yearly) with a new task's inputs.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Raise a new task that repeats every so often (daily, weekly, monthly or yearly) with a new task's inputs.",
       "annotations": {
         "title": "Create Recurring Task",
         "readOnlyHint": false,
@@ -1400,7 +1484,7 @@
       }
     },
     {
-      "name": "create_sales_dashboard",
+      "name": "create_sales_room_generator",
       "title": "Create Sales Room Generator",
       "description": "Asks the person to confirm in the app before it acts. Add a draft Sales Room Generator with its pages, its On Generation delivery and who is told when a room is viewed.",
       "annotations": {
@@ -1474,7 +1558,7 @@
     {
       "name": "create_task",
       "title": "Create Task",
-      "description": "Asks the person to confirm in the app before it acts. Raise a task in a project or not, never a subtask: phase, type, start, tags, followers, waiting link, price, switches.",
+      "description": "Asks the person to confirm in the app before it acts. Raise a task, once or repeating, never a subtask: project, phase, type, dates, tags, followers, waiting link, price.",
       "annotations": {
         "title": "Create Task",
         "readOnlyHint": false,
@@ -1544,6 +1628,30 @@
       }
     },
     {
+      "name": "deactivate_contact",
+      "title": "Deactivate Contact",
+      "description": "Asks the person to confirm in the app before it acts. Set one contact or several inactive, closing their portal login; with for_good, delete inactive contacts for good.",
+      "annotations": {
+        "title": "Deactivate Contact",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "deactivate_staff_member",
+      "title": "Deactivate Staff Member",
+      "description": "Asks the person to confirm in the app before it acts. Remove a colleague as the staff screen's Set Inactive does: the login closes, the record stays and can be restored.",
+      "annotations": {
+        "title": "Deactivate Staff Member",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_audience",
       "title": "Delete Audience",
       "description": "Asks the person to confirm in the app before it acts. Delete an audience and its subscribers and drips for good; refused while a campaign still mails it or a Circle keeps it.",
@@ -1558,19 +1666,19 @@
     {
       "name": "delete_circle",
       "title": "Delete Circle",
-      "description": "Asks the person to confirm in the app before it acts. Delete a circle for good; its members lose its portal access.",
+      "description": "Asks the person to confirm in the app before it acts. Delete one circle, or several at once, for good; their members lose the portal access they gave.",
       "annotations": {
         "title": "Delete Circle",
         "readOnlyHint": false,
         "destructiveHint": true,
-        "idempotentHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
     {
       "name": "delete_company",
       "title": "Delete or Deactivate Company",
-      "description": "Asks the person to confirm in the app before it acts. Set an active company inactive, or delete an inactive or idle one for good, as its CRM list does for the person asking.",
+      "description": "Asks the person to confirm in the app before it acts. Set active companies inactive, or delete inactive or idle ones for good, one or several at once, as their lists do.",
       "annotations": {
         "title": "Delete or Deactivate Company",
         "readOnlyHint": false,
@@ -1580,15 +1688,15 @@
       }
     },
     {
-      "name": "delete_contact",
-      "title": "Deactivate Contact",
-      "description": "Asks the person to confirm in the app before it acts. Set a contact inactive, as Set Inactive on the CRM screen does for the person asking; their portal login closes too.",
+      "name": "delete_dashboard",
+      "title": "Delete Dashboard",
+      "description": "Asks the person to confirm in the app before it acts. Delete a dashboard; the people it was assigned to see the fallback dashboard instead.",
       "annotations": {
-        "title": "Deactivate Contact",
+        "title": "Delete Dashboard",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
-        "openWorldHint": true
+        "openWorldHint": false
       }
     },
     {
@@ -1597,6 +1705,18 @@
       "description": "Asks the person to confirm in the app before it acts. Delete a deal for good; it leaves the pipeline board and the Deals list.",
       "annotations": {
         "title": "Delete Deal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_deal_exports",
+      "title": "Delete Deal Exports",
+      "description": "Asks the person to confirm in the app before it acts. Delete deals exports and their files from the Export List; one still running for under a day is kept.",
+      "annotations": {
+        "title": "Delete Deal Exports",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -1666,12 +1786,12 @@
     {
       "name": "delete_follow_up",
       "title": "Delete Follow-Up",
-      "description": "Asks the person to confirm in the app before it acts. Delete a follow-up for good; it leaves its calendars.",
+      "description": "Asks the person to confirm in the app before it acts. Delete one follow-up, or several at once, for good; they leave their calendars.",
       "annotations": {
         "title": "Delete Follow-Up",
         "readOnlyHint": false,
         "destructiveHint": true,
-        "idempotentHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
@@ -1700,14 +1820,62 @@
       }
     },
     {
+      "name": "delete_kb_articles",
+      "title": "Delete Knowledge Base Articles",
+      "description": "Asks the person to confirm in the app before it acts. Delete one or more knowledge base articles for good; the link of a live one then tells its readers it is gone.",
+      "annotations": {
+        "title": "Delete Knowledge Base Articles",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "delete_kb_templates",
+      "title": "Delete Article Templates",
+      "description": "Asks the person to confirm in the app before it acts. Delete one or more knowledge base article templates, all of them or none.",
+      "annotations": {
+        "title": "Delete Article Templates",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_knowledge_bases",
+      "title": "Delete Knowledge Bases",
+      "description": "Asks the person to confirm in the app before it acts. Delete one or more knowledge bases with every category and article inside them, or discard a Draft.",
+      "annotations": {
+        "title": "Delete Knowledge Bases",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "delete_menu_item",
+      "title": "Delete Menu Item",
+      "description": "Asks the person to confirm in the app before it acts. Delete a menu item the account added, with its sub-items. A built-in item is never deleted, only hidden.",
+      "annotations": {
+        "title": "Delete Menu Item",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_note",
       "title": "Delete Note",
-      "description": "Asks the person to confirm in the app before it acts. Delete a note as the note screen lets the person asking; a note that came from a support ticket stays.",
+      "description": "Asks the person to confirm in the app before it acts. Delete one note or several, as the notes tab and the Notes list do; a note from a support ticket stays.",
       "annotations": {
         "title": "Delete Note",
         "readOnlyHint": false,
         "destructiveHint": true,
-        "idempotentHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
@@ -1717,6 +1885,18 @@
       "description": "Asks the person to confirm in the app before it acts. Delete pipelines with their stages and stage automations; their deal generators move to another pipeline.",
       "annotations": {
         "title": "Delete Pipelines",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_portal_page",
+      "title": "Delete Portal Page",
+      "description": "Asks the person to confirm in the app before it acts. Delete a portal page into the Trash; it leaves every portal menu and start page it was on.",
+      "annotations": {
+        "title": "Delete Portal Page",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -1736,11 +1916,35 @@
       }
     },
     {
+      "name": "delete_project_generator",
+      "title": "Delete Project Generator",
+      "description": "Asks the person to confirm in the app before it acts. Delete a Project Generator: it leaves the list and its schedule stops; projects it already made stay.",
+      "annotations": {
+        "title": "Delete Project Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_proposal",
       "title": "Delete Draft Proposal",
       "description": "Asks the person to confirm in the app before it acts. Delete a draft proposal as the proposal list's Delete lets the person asking. One already sent or signed stays.",
       "annotations": {
         "title": "Delete Draft Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_proposal_generator",
+      "title": "Delete Proposal Generator",
+      "description": "Asks the person to confirm in the app before it acts. Delete a Proposal Generator for good; Proposals it already made stay, and forms and automations stop starting it.",
+      "annotations": {
+        "title": "Delete Proposal Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -1781,18 +1985,6 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
-      }
-    },
-    {
-      "name": "delete_staff_member",
-      "title": "Deactivate Staff Member",
-      "description": "Asks the person to confirm in the app before it acts. Remove a colleague as the staff screen's Set Inactive does: the login closes, the record stays and can be restored.",
-      "annotations": {
-        "title": "Deactivate Staff Member",
-        "readOnlyHint": false,
-        "destructiveHint": true,
-        "idempotentHint": true,
-        "openWorldHint": false
       }
     },
     {
@@ -1918,7 +2110,7 @@
     {
       "name": "delete_time_entry",
       "title": "Delete Time Entry",
-      "description": "Asks the person to confirm in the app before it acts. Delete selected stretches of a timer by ID. If any stretch is running or invoiced, none are deleted.",
+      "description": "Asks the person to confirm in the app before it acts. Delete a timer's stretches by ID, none if any is running or invoiced; or whole sittings, only their unbilled stretches.",
       "annotations": {
         "title": "Delete Time Entry",
         "readOnlyHint": false,
@@ -1964,6 +2156,18 @@
       }
     },
     {
+      "name": "discard_kb_template",
+      "title": "Delete Unsaved Article Template",
+      "description": "Asks the person to confirm in the app before it acts. Discard a new knowledge base article template nobody has saved content into yet.",
+      "annotations": {
+        "title": "Delete Unsaved Article Template",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "download_document_pdf",
       "title": "Get Document PDF",
       "description": "Get a document's PDF link and, for an uploaded PDF, its signed-copy page; other PDFs already hold the signatures.",
@@ -1972,6 +2176,18 @@
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "duplicate_dashboard",
+      "title": "Duplicate Dashboard",
+      "description": "Copy a dashboard with its blocks and look; the copy is assigned to nobody and is not a fallback.",
+      "annotations": {
+        "title": "Duplicate Dashboard",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
         "openWorldHint": false
       }
     },
@@ -2012,6 +2228,18 @@
       }
     },
     {
+      "name": "duplicate_portal_page",
+      "title": "Duplicate Portal Page",
+      "description": "Asks the person to confirm in the app before it acts. Copy a portal page with its content, menu groups and the people who see it; they see the copy at once.",
+      "annotations": {
+        "title": "Duplicate Portal Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "duplicate_project",
       "title": "Duplicate Project",
       "description": "Asks the person to confirm in the app before it acts. Start a copy of a project with its tasks and team; it is made in the background.",
@@ -2029,6 +2257,18 @@
       "description": "Copy a proposal into a new draft with the same pages, people and automations. Nothing is sent.",
       "annotations": {
         "title": "Duplicate Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "duplicate_proposal_generator",
+      "title": "Duplicate Proposal Generator",
+      "description": "Copy a Proposal Generator into a new draft with the same pages, options and automations. Nothing is sent.",
+      "annotations": {
+        "title": "Duplicate Proposal Generator",
         "readOnlyHint": false,
         "destructiveHint": false,
         "idempotentHint": false,
@@ -2101,6 +2341,18 @@
       "description": "Find or list audiences by name. Results include audience IDs and subscriber counts from the Audiences list.",
       "annotations": {
         "title": "Find Audiences",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_automation_email",
+      "title": "Find Automation Emails",
+      "description": "Find or list saved automation emails for individual contacts by title or status. Results include their ids.",
+      "annotations": {
+        "title": "Find Automation Emails",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -2206,7 +2458,7 @@
     {
       "name": "find_deal",
       "title": "Find Deals",
-      "description": "Find or list deals by title, contact, pipeline, stage, category, close date, amount, result, followed, oldest or newest.",
+      "description": "Find, list or sort deals by title, contact, pipeline, stage, category, close date, amount, result, followed or age.",
       "annotations": {
         "title": "Find Deals",
         "readOnlyHint": true,
@@ -2230,7 +2482,7 @@
     {
       "name": "find_deal_generator",
       "title": "Find Deal Generators",
-      "description": "Find or list Deal Generators by title, value, category, pipeline or stage, with the deals each one creates.",
+      "description": "Find, list or sort Deal Generators by title, value, category, pipeline or stage, with the deals each one creates.",
       "annotations": {
         "title": "Find Deal Generators",
         "readOnlyHint": true,
@@ -2245,18 +2497,6 @@
       "description": "Find contracts and other documents sent for signature, and drafts, by title, the person, a signer or signing status.",
       "annotations": {
         "title": "Find Documents",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": false
-      }
-    },
-    {
-      "name": "find_email_cannon",
-      "title": "Find Email Cannon Templates",
-      "description": "Find or list saved Email Cannon templates for individual contacts by title or status. Results include template IDs.",
-      "annotations": {
-        "title": "Find Email Cannon Templates",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -2348,11 +2588,71 @@
       }
     },
     {
+      "name": "find_invoice_generators",
+      "title": "Find On-Demand Invoice Generators",
+      "description": "Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings.",
+      "annotations": {
+        "title": "Find On-Demand Invoice Generators",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_item",
       "title": "Find Items",
       "description": "Find or list catalog items by name, oldest or newest first, as the invoice and estimate line picker offers them.",
       "annotations": {
         "title": "Find Items",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_kb_article",
+      "title": "Find Knowledge Base Articles",
+      "description": "Find knowledge base articles (help articles, FAQs) by words in title or summary, base or status, or oldest or newest.",
+      "annotations": {
+        "title": "Find Knowledge Base Articles",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_kb_template",
+      "title": "Find Article Templates",
+      "description": "Find the account's knowledge base article templates by words in their name or content, or oldest or newest first.",
+      "annotations": {
+        "title": "Find Article Templates",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_knowledge_base",
+      "title": "Find Knowledge Bases",
+      "description": "Find the account's knowledge bases (help centers) by words in their name or description, or oldest or newest first.",
+      "annotations": {
+        "title": "Find Knowledge Bases",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_menu_items",
+      "title": "Find Menu Items",
+      "description": "Find or list the menu items by label, or read one by id: where it opens, its icon and who sees it.",
+      "annotations": {
+        "title": "Find Menu Items",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -2386,7 +2686,7 @@
     {
       "name": "find_pipeline",
       "title": "Find Pipeline",
-      "description": "Find or list sales pipelines by name or the stages they hold, with their stage counts. Use before reading a pipeline.",
+      "description": "Find or list sales pipelines by words in their name or stage names, with stage counts. Use before reading a pipeline.",
       "annotations": {
         "title": "Find Pipeline",
         "readOnlyHint": true,
@@ -2437,6 +2737,18 @@
       "description": "Find or list proposals by title, client, status, valid-until date, value or owner, oldest or newest first.",
       "annotations": {
         "title": "Find Proposals",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_proposal_generators",
+      "title": "Find Proposal Generators",
+      "description": "Find or list Proposal Generators by title, or read one by id: status, options, value source and notification switch.",
+      "annotations": {
+        "title": "Find Proposal Generators",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -2638,7 +2950,7 @@
     {
       "name": "finish_timer",
       "title": "Complete Timer",
-      "description": "Asks the person to confirm in the app before it acts. Mark a paused timer Completed by its title or id; one running, already completed or with no recorded time is refused.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Complete a paused or stopped timer by title or id, stopping a held sitting first; a counting or empty one is refused.",
       "annotations": {
         "title": "Complete Timer",
         "readOnlyHint": false,
@@ -2650,7 +2962,7 @@
     {
       "name": "follow_talk_topics",
       "title": "Set Talk Topics Followed",
-      "description": "Asks the person to confirm in the app before it acts. Follow or unfollow one or several Talk topics of a named project, for the person asking alone; nobody is told.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Follow or unfollow one or several Talk topics of a named project, for the person asking alone; nobody is told.",
       "annotations": {
         "title": "Set Talk Topics Followed",
         "readOnlyHint": false,
@@ -2770,7 +3082,7 @@
     {
       "name": "link_task_start_date",
       "title": "Link Task Start Date",
-      "description": "Asks the person to confirm in the app before it acts. Link a task's Start Date to the Due Date of another task in its project, with days of lag.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Link a task's Start Date to the Due Date of another task in its project, with days of lag after it, or before.",
       "annotations": {
         "title": "Link Task Start Date",
         "readOnlyHint": false,
@@ -2864,6 +3176,18 @@
       }
     },
     {
+      "name": "mark_deal_activity_read",
+      "title": "Set Deal Activity as Read",
+      "description": "Asks the person to confirm in the app before it acts. Mark all deal activity as read for the person asking, clearing their unread count; nobody else's count changes.",
+      "annotations": {
+        "title": "Set Deal Activity as Read",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "mark_talk_topic_read",
       "title": "Set Talk Topic as Read",
       "description": "Asks the person to confirm in the app before it acts. Mark one Talk topic of a named project read for the person asking and clear their notices about it.",
@@ -2888,11 +3212,47 @@
       }
     },
     {
+      "name": "merge_companies",
+      "title": "Merge Duplicate Companies",
+      "description": "Asks the person to confirm in the app before it acts. Merge 2 to 10 duplicate companies into one kept company, as the merge panel does; undone from Find Duplicates.",
+      "annotations": {
+        "title": "Merge Duplicate Companies",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "merge_contacts",
+      "title": "Merge Duplicate Contacts",
+      "description": "Asks the person to confirm in the app before it acts. Merge 2 to 10 duplicate contacts into one kept contact, as the merge panel does; undone from Find Duplicates.",
+      "annotations": {
+        "title": "Merge Duplicate Contacts",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "move_deal",
       "title": "Move Deal",
       "description": "Asks the person to confirm in the app before it acts. Move a deal to another stage of its pipeline, which runs that stage's automations.",
       "annotations": {
         "title": "Move Deal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "move_kb_articles",
+      "title": "Move Knowledge Base Articles",
+      "description": "Asks the person to confirm in the app before it acts. Move or file knowledge base articles under one category of a knowledge base; a live one keeps its old link working.",
+      "annotations": {
+        "title": "Move Knowledge Base Articles",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -2924,9 +3284,33 @@
       }
     },
     {
+      "name": "order_featured_kb_articles",
+      "title": "Reorder Featured Articles",
+      "description": "Asks the person to confirm in the app before it acts. Set the order of a knowledge base's Featured articles: name every featured article it holds, first to last.",
+      "annotations": {
+        "title": "Reorder Featured Articles",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "order_kb_articles_in_category",
+      "title": "Reorder Articles in Category",
+      "description": "Asks the person to confirm in the app before it acts. Set the order readers see a knowledge base category's articles in: name every article it holds, first to last.",
+      "annotations": {
+        "title": "Reorder Articles in Category",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "pause_timer",
       "title": "Pause Timer",
-      "description": "Asks the person to confirm in the app before it acts. Pause a running timer by its title or id; its running stretch ends now.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Pause a counting timer by title or id; its sitting is held, so resuming continues it and stopping ends it.",
       "annotations": {
         "title": "Pause Timer",
         "readOnlyHint": false,
@@ -2938,7 +3322,7 @@
     {
       "name": "pin_talk_topics",
       "title": "Set Talk Topics Pinned",
-      "description": "Asks the person to confirm in the app before it acts. Pin or unpin one or several Talk topics of a named project at the top of the person's own list alone; nobody is told.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Pin or unpin one or several Talk topics of a named project at the top of the person's own list alone; nobody is told.",
       "annotations": {
         "title": "Set Talk Topics Pinned",
         "readOnlyHint": false,
@@ -2962,7 +3346,7 @@
     {
       "name": "preview_timer_billing",
       "title": "Preview Timer Billing",
-      "description": "Price billing one timer's time, or several timers' together, before billing: the charge, or why refused; bills nothing.",
+      "description": "Price billing one timer, or several together, as whole sittings per rate: the charge, or why refused; bills nothing.",
       "annotations": {
         "title": "Preview Timer Billing",
         "readOnlyHint": true,
@@ -3022,7 +3406,7 @@
     {
       "name": "read_audience_drips",
       "title": "Read Audience Drips",
-      "description": "List an audience's drips in order with their timing, emails and actions, and the actions an action drip may run.",
+      "description": "List an audience's drips in order with their timing, emails and the automations each action drip runs.",
       "annotations": {
         "title": "Read Audience Drips",
         "readOnlyHint": true,
@@ -3034,7 +3418,7 @@
     {
       "name": "read_automations",
       "title": "Read Automations",
-      "description": "List the automations a Form, Project, phase, Task, deal stage, drip, generator or template runs, flagging paused ones.",
+      "description": "List the automations a Form, Project, phase, Task, deal, stage, drip, generator or template runs, flagging paused ones.",
       "annotations": {
         "title": "Read Automations",
         "readOnlyHint": true,
@@ -3118,7 +3502,7 @@
     {
       "name": "read_company",
       "title": "Get Company Details",
-      "description": "Read one company in full, custom fields included, as the person asking could open it.",
+      "description": "Read one company in full, custom fields included and its Timeline when asked, as the person asking could open it.",
       "annotations": {
         "title": "Get Company Details",
         "readOnlyHint": true,
@@ -3130,7 +3514,7 @@
     {
       "name": "read_contact",
       "title": "Get Contact Details",
-      "description": "Read one contact in full (custom fields, company and the companies it represents) as the person asking could open it.",
+      "description": "Read one contact in full (custom fields, companies, and its Timeline when asked) as the person asking could open it.",
       "annotations": {
         "title": "Get Contact Details",
         "readOnlyHint": true,
@@ -3142,7 +3526,7 @@
     {
       "name": "read_contact_timeline",
       "title": "Read Contact Timeline",
-      "description": "Read what happened lately with a contact, or a company and its people, as its Timeline shows: emails, meetings, tasks.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Read what happened lately with a contact, or a company and its people, as its Timeline shows: emails, meetings, tasks.",
       "annotations": {
         "title": "Read Contact Timeline",
         "readOnlyHint": true,
@@ -3152,9 +3536,21 @@
       }
     },
     {
+      "name": "read_dashboard",
+      "title": "Get Dashboard Details",
+      "description": "Read one dashboard: title, fallback, who it is for, its content blocks and its look.",
+      "annotations": {
+        "title": "Get Dashboard Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_deal",
       "title": "Get Deal Details",
-      "description": "Read one deal: how likely it is, amount, pipeline stage, won or lost, close date, contact, who follows it, history.",
+      "description": "Read one deal: likelihood, amount, stage and time in each, won or lost, close date, contact, followers, paged history.",
       "annotations": {
         "title": "Get Deal Details",
         "readOnlyHint": true,
@@ -3178,7 +3574,7 @@
     {
       "name": "read_deal_forecast",
       "title": "Read Deal Forecast",
-      "description": "Read a pipeline forecast by month: open, weighted, won and expected sales revenue to close.",
+      "description": "Read a pipeline forecast by month: open, weighted, won and forecast, by currency, with share and open pipeline. Each figure held in more than one currency also lists what it holds in each currency. Each month gives its share: the forecast as a whole percent of everything open and won that month, left empty when the month is empty or holds money that could not be converted. The open pipeline is every undecided deal of the pipeline and its worth, as the forecast's header shows it.",
       "annotations": {
         "title": "Read Deal Forecast",
         "readOnlyHint": true,
@@ -3308,6 +3704,42 @@
       }
     },
     {
+      "name": "read_kb_article",
+      "title": "Get Knowledge Base Article",
+      "description": "Read one knowledge base article: its summary, knowledge base, category, whether it is published and its public address.",
+      "annotations": {
+        "title": "Get Knowledge Base Article",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_kb_template",
+      "title": "Get Article Template",
+      "description": "Read one knowledge base article template: its name, the start of its content, and whether it was ever saved.",
+      "annotations": {
+        "title": "Get Article Template",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_knowledge_base",
+      "title": "Get Knowledge Base Details",
+      "description": "Read one knowledge base: how many articles it holds, each category with the id articles file under, its Featured order.",
+      "annotations": {
+        "title": "Get Knowledge Base Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_note",
       "title": "Get Note Details",
       "description": "Read one note (message, author, the record it is on) as the person asking would see it on its notes tab.",
@@ -3334,9 +3766,21 @@
     {
       "name": "read_pipeline",
       "title": "Read Pipeline",
-      "description": "Read a sales pipeline: its stages in order, each one's likelihood and the automations on entering or leaving it.",
+      "description": "Read a sales pipeline: its stages in order with likelihood, deal count and automations, and the board's column totals.",
       "annotations": {
         "title": "Read Pipeline",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_portal_page",
+      "title": "Get Portal Page Details",
+      "description": "Read one portal page: titles, who sees it, menu groups, display, email switches and its content blocks.",
+      "annotations": {
+        "title": "Get Portal Page Details",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -3349,6 +3793,18 @@
       "description": "Read one project as the person asking could open it: open tasks, Custom Fields, and who its tasks can be assigned to.",
       "annotations": {
         "title": "Get Project Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_project_generator",
+      "title": "Read Project Generator",
+      "description": "Read a Project Generator as its view shows it: project name, status, dates, description, teams, leader and economics.",
+      "annotations": {
+        "title": "Read Project Generator",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -3404,9 +3860,21 @@
       }
     },
     {
+      "name": "read_start_page",
+      "title": "Get Start Page",
+      "description": "Read who starts on a portal page: contacts, staff, Circles and Teams.",
+      "annotations": {
+        "title": "Get Start Page",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_subscription",
       "title": "Get Subscription Details",
-      "description": "Read one client's subscription: what it bills, how often, its next bill date, status, tax and discount.",
+      "description": "Read one client's subscription: what it bills, how often, next bill date, status, tax, discount and its payment log.",
       "annotations": {
         "title": "Get Subscription Details",
         "readOnlyHint": true,
@@ -3418,7 +3886,7 @@
     {
       "name": "read_subscription_log",
       "title": "Read Subscription Payment Log",
-      "description": "Read why a subscription's payment failed: its payment attempts and the payment error its log window shows.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Read why a subscription's payment failed: its payment attempts and the payment error its log window shows.",
       "annotations": {
         "title": "Read Subscription Payment Log",
         "readOnlyHint": true,
@@ -3490,7 +3958,7 @@
     {
       "name": "read_timer",
       "title": "Get Timer Details",
-      "description": "Read one timer: its tracked time, time entries with start and end, rate, billed and unbilled money, and what it is for.",
+      "description": "Read one timer: tracked time, rate, money, what it is for, and its entries, each with worked time, pauses and amount.",
       "annotations": {
         "title": "Get Timer Details",
         "readOnlyHint": true,
@@ -3502,7 +3970,7 @@
     {
       "name": "read_timesheet_week",
       "title": "Read Timesheet Week",
-      "description": "Read a person's timesheet week: each day's tracked time and the timers behind it, only timers the asker can see.",
+      "description": "Read a person's week: each day's time and the timers the asker can see behind it: counting, paused, stopped, completed.",
       "annotations": {
         "title": "Read Timesheet Week",
         "readOnlyHint": true,
@@ -3644,6 +4112,18 @@
       }
     },
     {
+      "name": "remove_all_circle_members",
+      "title": "Remove All Circle Members",
+      "description": "Asks the person to confirm in the app before it acts. Take every member out of one or more circles; the circles stay, and their members lose the portal access they gave.",
+      "annotations": {
+        "title": "Remove All Circle Members",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "remove_audience_drip",
       "title": "Remove Audience Drip",
       "description": "Asks the person to confirm in the app before it acts. Remove a drip from an audience; members still waiting for it never get it.",
@@ -3670,7 +4150,7 @@
     {
       "name": "remove_company_tag",
       "title": "Remove Company Tag",
-      "description": "Asks the person to confirm in the app before it acts. Take one tag off a company by its name; the company's other tags stay.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Take one tag off a company by its name; the company's other tags stay.",
       "annotations": {
         "title": "Remove Company Tag",
         "readOnlyHint": false,
@@ -3694,7 +4174,7 @@
     {
       "name": "remove_contact_tag",
       "title": "Remove Contact Tag",
-      "description": "Asks the person to confirm in the app before it acts. Take one tag off a contact by its name; the contact's other tags stay.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Take one tag off a contact by its name; the contact's other tags stay.",
       "annotations": {
         "title": "Remove Contact Tag",
         "readOnlyHint": false,
@@ -3742,7 +4222,7 @@
     {
       "name": "remove_staff_from_team",
       "title": "Remove Staff from Team",
-      "description": "Asks the person to confirm in the app before it acts. Take one colleague off a team, by the team's and the colleague's ids. They leave its projects and chat.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Take one colleague off a team, by the team's and the colleague's ids. They leave its projects and chat.",
       "annotations": {
         "title": "Remove Staff from Team",
         "readOnlyHint": false,
@@ -3754,7 +4234,7 @@
     {
       "name": "remove_task_dependency",
       "title": "Remove Task Dependency",
-      "description": "Asks the person to confirm in the app before it acts. Remove a task's dependency, so it no longer waits on the other task, hidden or locked.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Remove a task's dependency, so it no longer waits on the other task, hidden or locked.",
       "annotations": {
         "title": "Remove Task Dependency",
         "readOnlyHint": false,
@@ -3766,7 +4246,7 @@
     {
       "name": "remove_task_follower",
       "title": "Remove Task Follower",
-      "description": "Asks the person to confirm in the app before it acts. Remove one person from a task's followers; subtasks they hold go back to its assignee only with return_held_subtasks.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Remove one person from a task's followers; subtasks they hold go back to its assignee only with return_held_subtasks.",
       "annotations": {
         "title": "Remove Task Follower",
         "readOnlyHint": false,
@@ -3788,6 +4268,18 @@
       }
     },
     {
+      "name": "rename_kb_template",
+      "title": "Update Article Template Name",
+      "description": "Asks the person to confirm in the app before it acts. Rename a knowledge base article template, such as an Untitled one; only its name changes, its content stays as it is.",
+      "annotations": {
+        "title": "Update Article Template Name",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "rename_signing_identity",
       "title": "Update Signing Identity",
       "description": "Asks the person to confirm in the app before it acts. Rename a Signing Identity. Its type stays, and generators keep the name they copied.",
@@ -3802,7 +4294,7 @@
     {
       "name": "rename_talk_topic",
       "title": "Update Talk Topic Title",
-      "description": "Asks the person to confirm in the app before it acts. Rename or retitle one Talk topic of a named project; in Client Talk its clients see the new title at once.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Rename or retitle one Talk topic of a named project; in Client Talk its clients see the new title at once.",
       "annotations": {
         "title": "Update Talk Topic Title",
         "readOnlyHint": false,
@@ -3817,6 +4309,30 @@
       "description": "Asks the person to confirm in the app before it acts. Reopen a won or lost deal, so it is open again in its stage.",
       "annotations": {
         "title": "Reopen Deal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "reorder_menu_items",
+      "title": "Reorder Menu Items",
+      "description": "Asks the person to confirm in the app before it acts. Put the top level of the menu, or one item's sub-items, in a new order; items not named keep their order after.",
+      "annotations": {
+        "title": "Reorder Menu Items",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "reorder_portal_pages",
+      "title": "Reorder Portal Pages",
+      "description": "Asks the person to confirm in the app before it acts. Put the portal pages of one menu group in a new order, top first; pages not named keep their order after them.",
+      "annotations": {
+        "title": "Reorder Portal Pages",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -3862,7 +4378,7 @@
     {
       "name": "repoint_timer",
       "title": "Move Timer to Other Work",
-      "description": "Asks the person to confirm in the app before it acts. Point a timer at a different task, project or client, or at nothing; its time moves too and it keeps running.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Point a timer at a different task, project or client, or at nothing; its time moves too and its status stays.",
       "annotations": {
         "title": "Move Timer to Other Work",
         "readOnlyHint": false,
@@ -3946,7 +4462,7 @@
     {
       "name": "restore_contact",
       "title": "Restore Contact",
-      "description": "Asks the person to confirm in the app before it acts. Bring back an inactive contact, as Set Active does; they rejoin their marketing lists.",
+      "description": "Asks the person to confirm in the app before it acts. Bring back one inactive contact or several, as Set Active does; one brought back alone rejoins their marketing lists.",
       "annotations": {
         "title": "Restore Contact",
         "readOnlyHint": false,
@@ -4018,7 +4534,7 @@
     {
       "name": "restore_time_entry",
       "title": "Restore Deleted Time Entry",
-      "description": "Asks the person to confirm in the app before it acts. Put back one or several stretches deleted from a timer within the last ten minutes, by the ids they had.",
+      "description": "Asks the person to confirm in the app before it acts. Put back stretches deleted from a timer in the last ten minutes, by id; a sitting by the time_entries its delete gave.",
       "annotations": {
         "title": "Restore Deleted Time Entry",
         "readOnlyHint": false,
@@ -4066,7 +4582,7 @@
     {
       "name": "resume_timer",
       "title": "Resume Timer",
-      "description": "Asks the person to confirm in the app before it acts. Run a paused or completed timer again by its title or id; running a completed one clears its Completed.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Resume a paused, stopped or completed timer by title or id; a paused one continues its sitting, others start a new one.",
       "annotations": {
         "title": "Resume Timer",
         "readOnlyHint": false,
@@ -4138,7 +4654,7 @@
     {
       "name": "run_ar_aging_report",
       "title": "Run Accounts Receivable Aging",
-      "description": "Run Accounts Receivable Aging: what clients owe on unpaid invoices, by days overdue (0-30 to 91+) or by client.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Accounts Receivable Aging: what clients owe on unpaid invoices, by days overdue (0-30 to 91+) or by client.",
       "annotations": {
         "title": "Run Accounts Receivable Aging",
         "readOnlyHint": true,
@@ -4148,9 +4664,21 @@
       }
     },
     {
+      "name": "run_confirmed_build_plan",
+      "title": "Run Confirmed Build Plan",
+      "description": "Asks the person to confirm in the app before it acts. Run a finished build plan, setting up its forms, fields and automations at once, once the account owner confirms.",
+      "annotations": {
+        "title": "Run Confirmed Build Plan",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "run_email_campaign_performance_report",
       "title": "Run Email Campaign Performance",
-      "description": "Run Email Campaign Performance: sends, opens, clicks and unsubscribes, by campaign, month, audience or link.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Email Campaign Performance: sends, opens, clicks and unsubscribes, by campaign, month, audience or link.",
       "annotations": {
         "title": "Run Email Campaign Performance",
         "readOnlyHint": true,
@@ -4162,7 +4690,7 @@
     {
       "name": "run_invoice_status_report",
       "title": "Run Invoice Status Summary",
-      "description": "Run Invoice Status Summary: the invoices of a period counted and totaled by status, by month or by client.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Invoice Status Summary: the invoices of a period counted and totaled by status, by month or by client.",
       "annotations": {
         "title": "Run Invoice Status Summary",
         "readOnlyHint": true,
@@ -4174,7 +4702,7 @@
     {
       "name": "run_on_time_completion_report",
       "title": "Run On-time Completion",
-      "description": "Run On-time Completion: tasks finished on time or late in a period, by project, assignee, client, leader or month.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run On-time Completion: tasks finished on time or late in a period, by project, assignee, client, leader or month.",
       "annotations": {
         "title": "Run On-time Completion",
         "readOnlyHint": true,
@@ -4186,7 +4714,7 @@
     {
       "name": "run_overdue_tasks_report",
       "title": "Run Overdue Tasks",
-      "description": "Run Overdue Tasks: tasks past their due date and how late, by project, assignee, client, project leader or status.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Overdue Tasks: tasks past their due date and how late, by project, assignee, client, project leader or status.",
       "annotations": {
         "title": "Run Overdue Tasks",
         "readOnlyHint": true,
@@ -4198,7 +4726,7 @@
     {
       "name": "run_payments_received_report",
       "title": "Run Payments Received",
-      "description": "Run Payments Received: payments taken in a period, by day, week, month, client, method, gateway or status, or each one.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Payments Received: payments taken in a period, by day, week, month, client, method, gateway or status, or each one.",
       "annotations": {
         "title": "Run Payments Received",
         "readOnlyHint": true,
@@ -4210,7 +4738,7 @@
     {
       "name": "run_profit_and_loss_report",
       "title": "Run Profit & Loss",
-      "description": "Run Profit & Loss: income, refunds, expenses, tax and net profit in a period, by month, direction or category.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Profit & Loss: income, refunds, expenses, tax and net profit in a period, by month, direction or category.",
       "annotations": {
         "title": "Run Profit & Loss",
         "readOnlyHint": true,
@@ -4222,7 +4750,7 @@
     {
       "name": "run_project_health_report",
       "title": "Run Project Health",
-      "description": "Run Project Health: projects on track, at risk or overdue and their progress, by project leader, client or status.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Project Health: projects on track, at risk or overdue and their progress, by project leader, client or status.",
       "annotations": {
         "title": "Run Project Health",
         "readOnlyHint": true,
@@ -4232,9 +4760,21 @@
       }
     },
     {
+      "name": "run_report",
+      "title": "Run Report",
+      "description": "Run one of the Reports screen's reports, grouped, filtered and narrowed as that report offers, a page at a time.",
+      "annotations": {
+        "title": "Run Report",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "run_revenue_overview_report",
       "title": "Run Revenue Overview",
-      "description": "Run Revenue Overview: invoiced, collected and outstanding revenue by month, quarter, year, invoice status or client.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Revenue Overview: invoiced, collected and outstanding revenue by month, quarter, year, invoice status or client.",
       "annotations": {
         "title": "Run Revenue Overview",
         "readOnlyHint": true,
@@ -4246,7 +4786,7 @@
     {
       "name": "run_sales_by_target_report",
       "title": "Run Sales by Target",
-      "description": "Run Sales by Target: what each client was invoiced in a period, by client, month or owner, or invoice by invoice.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Sales by Target: what each client was invoiced in a period, by client, month or owner, or invoice by invoice.",
       "annotations": {
         "title": "Run Sales by Target",
         "readOnlyHint": true,
@@ -4258,7 +4798,7 @@
     {
       "name": "run_sales_pipeline_report",
       "title": "Run Sales Pipeline",
-      "description": "Run Sales Pipeline: the deals of a pipeline, their value and weighted value, by stage, client or expected close month.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Sales Pipeline: the deals of a pipeline, their value and weighted value, by stage, client or expected close month.",
       "annotations": {
         "title": "Run Sales Pipeline",
         "readOnlyHint": true,
@@ -4270,7 +4810,7 @@
     {
       "name": "run_sales_tax_report",
       "title": "Run Sales Tax",
-      "description": "Run Sales Tax: the tax collected, refunded and net on payments in a period, by tax or by month.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Sales Tax: the tax collected, refunded and net on payments in a period, by tax or by month.",
       "annotations": {
         "title": "Run Sales Tax",
         "readOnlyHint": true,
@@ -4282,7 +4822,7 @@
     {
       "name": "run_timesheets_report",
       "title": "Run Timesheets",
-      "description": "Run Timesheets: the time logged in a period, entry by entry or by day, week, month, staff, client, project or task.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Timesheets: the time logged in a period, entry by entry or by day, week, month, staff, client, project or task.",
       "annotations": {
         "title": "Run Timesheets",
         "readOnlyHint": true,
@@ -4294,12 +4834,24 @@
     {
       "name": "run_uninvoiced_time_report",
       "title": "Run Uninvoiced Time and Value",
-      "description": "Run Uninvoiced Time and Value: billable time not yet invoiced and its value, by client, project, staff, task or date.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Run Uninvoiced Time and Value: billable time not yet invoiced and its value, by client, project, staff, task or date.",
       "annotations": {
         "title": "Run Uninvoiced Time and Value",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "save_kb_article_as_template",
+      "title": "Create Template from Article",
+      "description": "Save or turn a knowledge base article's content into a new article template, named as the article unless titled.",
+      "annotations": {
+        "title": "Create Template from Article",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": false,
         "openWorldHint": false
       }
     },
@@ -4340,6 +4892,18 @@
       }
     },
     {
+      "name": "send_automation_email",
+      "title": "Send Automation Email",
+      "description": "Asks the person to confirm in the app before it acts. Send one or more active automation emails, saved and reusable, to one contact with a portal login.",
+      "annotations": {
+        "title": "Send Automation Email",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "send_campaign",
       "title": "Send Campaign",
       "description": "Asks the person to confirm in the app before it acts. Send a draft campaign now, or schedule it for a stated time, to the audiences named; a sent one never goes again.",
@@ -4357,18 +4921,6 @@
       "description": "Asks the person to confirm in the app before it acts. Send a draft document for signature: its first signers are emailed, later signers in their turn.",
       "annotations": {
         "title": "Send Document",
-        "readOnlyHint": false,
-        "destructiveHint": true,
-        "idempotentHint": false,
-        "openWorldHint": true
-      }
-    },
-    {
-      "name": "send_email_cannon",
-      "title": "Send Email Cannon Template",
-      "description": "Asks the person to confirm in the app before it acts. Send, fire or shoot one or more active Email Cannons, saved email templates, to one contact with a portal login.",
-      "annotations": {
-        "title": "Send Email Cannon Template",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -4438,12 +4990,12 @@
     {
       "name": "set_circle_status",
       "title": "Set Circle Status",
-      "description": "Asks the person to confirm in the app before it acts. Switch a circle on or off; off takes its portal access from its members.",
+      "description": "Asks the person to confirm in the app before it acts. Switch one circle, or several at once, on or off; off takes its portal access from its members.",
       "annotations": {
         "title": "Set Circle Status",
         "readOnlyHint": false,
         "destructiveHint": true,
-        "idempotentHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
@@ -4462,9 +5014,21 @@
     {
       "name": "set_contact_salespeople",
       "title": "Set Contact Salespeople",
-      "description": "Asks the person to confirm in the app before it acts. Set a contact's primary salesperson and the other salespeople (sales reps) it is shared with, or unassign them.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Set a contact's primary salesperson and the other salespeople (sales reps) it is shared with, or unassign them.",
       "annotations": {
         "title": "Set Contact Salespeople",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "set_default_dashboard",
+      "title": "Set Fallback Dashboard",
+      "description": "Asks the person to confirm in the app before it acts. Make a dashboard the fallback everyone without a dashboard of their own sees; it replaces the current fallback.",
+      "annotations": {
+        "title": "Set Fallback Dashboard",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -4486,7 +5050,7 @@
     {
       "name": "set_follow_up_status",
       "title": "Set Follow-Up Status",
-      "description": "Asks the person to confirm in the app before it acts. Mark a follow-up done, which runs its automations, or not done.",
+      "description": "Asks the person to confirm in the app before it acts. Mark one follow-up done, running its automations, or not done; or several, as the Follow-Ups list does, running none.",
       "annotations": {
         "title": "Set Follow-Up Status",
         "readOnlyHint": false,
@@ -4510,7 +5074,7 @@
     {
       "name": "set_project_status",
       "title": "Set Project Status",
-      "description": "Asks the person to confirm in the app before it acts. Set a project's status to one of the account's own; Completed finishes it.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Set a project's status to one of the account's own; Completed finishes it.",
       "annotations": {
         "title": "Set Project Status",
         "readOnlyHint": false,
@@ -4546,7 +5110,7 @@
     {
       "name": "set_talk_topic_status",
       "title": "Set Talk Topic Status",
-      "description": "Asks the person to confirm in the app before it acts. Move one or several Talk topics of a named project to one of the room's statuses, as the bulk bar does; never Snoozed.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Move one or several Talk topics of a named project to one of the room's statuses, as the bulk bar does; never Snoozed.",
       "annotations": {
         "title": "Set Talk Topic Status",
         "readOnlyHint": false,
@@ -4558,7 +5122,7 @@
     {
       "name": "set_talk_topic_type",
       "title": "Set Talk Topic Type",
-      "description": "Asks the person to confirm in the app before it acts. Give one Talk topic of a named project one of the room's types, as its header does.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Give one Talk topic of a named project one of the room's types, as its header does.",
       "annotations": {
         "title": "Set Talk Topic Type",
         "readOnlyHint": false,
@@ -4570,7 +5134,7 @@
     {
       "name": "set_task_dependency",
       "title": "Set Task Dependency",
-      "description": "Asks the person to confirm in the app before it acts. Make a task wait on another of its project: hide or lock it from edits until that one reaches a status, e.g. Completed.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Make a task wait on another of its project: hide or lock it from edits until that one reaches a status, e.g. Completed.",
       "annotations": {
         "title": "Set Task Dependency",
         "readOnlyHint": false,
@@ -4582,7 +5146,7 @@
     {
       "name": "set_task_priority",
       "title": "Set Task Priority",
-      "description": "Asks the person to confirm in the app before it acts. Set a task's priority (urgent, high, normal, low or the account's own) by its title or id.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Set a task's priority (urgent, high, normal, low or the account's own) by its title or id.",
       "annotations": {
         "title": "Set Task Priority",
         "readOnlyHint": false,
@@ -4606,7 +5170,7 @@
     {
       "name": "set_task_time_spent",
       "title": "Set Task Time Spent",
-      "description": "Asks the person to confirm in the app before it acts. Set a task's Time Spent to the hours given, or to the time tracked on it by its timers.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Set a task's Time Spent to the hours given, or to the time tracked on it by its timers.",
       "annotations": {
         "title": "Set Task Time Spent",
         "readOnlyHint": false,
@@ -4642,7 +5206,7 @@
     {
       "name": "set_ticket_priority",
       "title": "Set Support Ticket Priority",
-      "description": "Asks the person to confirm in the app before it acts. Set a support conversation's priority to one of the account's own, such as High, Normal or Low.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Set a support conversation's priority to one of the account's own, such as High, Normal or Low.",
       "annotations": {
         "title": "Set Support Ticket Priority",
         "readOnlyHint": false,
@@ -4654,7 +5218,7 @@
     {
       "name": "set_ticket_status",
       "title": "Set Support Ticket Status",
-      "description": "Asks the person to confirm in the app before it acts. Close, reopen or set a support conversation's status, such as Active or Pending; deleting is never a status.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Close, reopen or set a support conversation's status, such as Active or Pending; deleting is never a status.",
       "annotations": {
         "title": "Set Support Ticket Status",
         "readOnlyHint": false,
@@ -4666,7 +5230,7 @@
     {
       "name": "set_timer_day",
       "title": "Set Timer Hours for One Day",
-      "description": "Asks the person to confirm in the app before it acts. Set a timer's total hours for one day, such as 3.5; refused below the hours billed that day or while it runs that day.",
+      "description": "Asks the person to confirm in the app before it acts. Set a timer's hours for a day, like 3.5, paused or stopped alike; refused below its billed hours or on a day it runs.",
       "annotations": {
         "title": "Set Timer Hours for One Day",
         "readOnlyHint": false,
@@ -4750,7 +5314,7 @@
     {
       "name": "start_timer",
       "title": "Start Timer",
-      "description": "Asks the person to confirm in the app before it acts. Start a running timer now in the person's own name at their own rate (takes no rate), beside any already running.",
+      "description": "Asks the person to confirm in the app before it acts. Start a timer counting now in the person's own name at their own rate (takes no rate), beside any already counting.",
       "annotations": {
         "title": "Start Timer",
         "readOnlyHint": false,
@@ -4786,7 +5350,7 @@
     {
       "name": "tag_talk_topics",
       "title": "Tag Talk Topics",
-      "description": "Asks the person to confirm in the app before it acts. Add or remove the room's own tags on one or several Talk topics of a named project; a tag is never created.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Add or remove the room's own tags on one or several Talk topics of a named project; a tag is never created.",
       "annotations": {
         "title": "Tag Talk Topics",
         "readOnlyHint": false,
@@ -4798,7 +5362,7 @@
     {
       "name": "tag_ticket",
       "title": "Tag Support Ticket",
-      "description": "Asks the person to confirm in the app before it acts. Add or remove one of the account's own tags on a support conversation; a tag is never created.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Add or remove one of the account's own tags on a support conversation; a tag is never created.",
       "annotations": {
         "title": "Tag Support Ticket",
         "readOnlyHint": false,
@@ -4808,11 +5372,11 @@
       }
     },
     {
-      "name": "test_send_email_cannon",
-      "title": "Send Email Cannon Template Test",
-      "description": "Asks the person to confirm in the app before it acts. Send a test of an Email Cannon, a saved email template, to the addresses given, or to the person asking when none are.",
+      "name": "test_send_automation_email",
+      "title": "Test Send Automation Email",
+      "description": "Asks the person to confirm in the app before it acts. Send a test of an automation email to the addresses given, or to the person asking when none are.",
       "annotations": {
-        "title": "Send Email Cannon Template Test",
+        "title": "Test Send Automation Email",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -4825,6 +5389,18 @@
       "description": "Asks the person to confirm in the app before it acts. Tick a step of a person's checklist for them, running that step's automations; a step already done is refused.",
       "annotations": {
         "title": "Complete Checklist Step",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "unassign_all_from_circle",
+      "title": "Remove All Members from Circle",
+      "description": "Asks the person to confirm in the app before it acts. Take every member out of a circle; they all lose its portal access.",
+      "annotations": {
+        "title": "Remove All Members from Circle",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -4906,7 +5482,7 @@
     {
       "name": "unlink_task_start_date",
       "title": "Unlink Task Start Date",
-      "description": "Asks the person to confirm in the app before it acts. Unlink a task's Start Date from the other task's Due Date it follows; the task keeps its dates.",
+      "description": "Retiring on 2027-03-08; its replacement is named in _meta.replacedBy. Asks the person to confirm in the app before it acts. Unlink a task's Start Date from the other task's Due Date it follows; the task keeps its dates.",
       "annotations": {
         "title": "Unlink Task Start Date",
         "readOnlyHint": false,
@@ -4954,7 +5530,7 @@
     {
       "name": "update_circle",
       "title": "Update Circle",
-      "description": "Asks the person to confirm in the app before it acts. Change a circle's name, description or color (only the fields you name); members change through their own tools.",
+      "description": "Asks the person to confirm in the app before it acts. Change a circle's name, description, color, whether new clients or prospects join it, and its synced audience.",
       "annotations": {
         "title": "Update Circle",
         "readOnlyHint": false,
@@ -4966,7 +5542,7 @@
     {
       "name": "update_company",
       "title": "Update Company",
-      "description": "Asks the person to confirm in the app before it acts. Change a company's details, its address and Custom Fields included. Only the fields you name are touched.",
+      "description": "Asks the person to confirm in the app before it acts. Change a company's details, logos, address, temporary email, circles, WORLDs, tags or Custom Fields; Bulk Edit several.",
       "annotations": {
         "title": "Update Company",
         "readOnlyHint": false,
@@ -4978,7 +5554,7 @@
     {
       "name": "update_contact",
       "title": "Update Contact",
-      "description": "Asks the person to confirm in the app before it acts. Change a contact's details, company, address, WORLDs or Custom Fields; only fields you name change, never the role.",
+      "description": "Asks the person to confirm in the app before it acts. Change a contact's details, picture, address, tags, salespeople, coordinator, WORLDs or Custom Fields; Bulk Edit many.",
       "annotations": {
         "title": "Update Contact",
         "readOnlyHint": false,
@@ -4988,11 +5564,35 @@
       }
     },
     {
+      "name": "update_dashboard",
+      "title": "Update Dashboard",
+      "description": "Asks the person to confirm in the app before it acts. Change a dashboard: its content blocks, look, title and who it is for.",
+      "annotations": {
+        "title": "Update Dashboard",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_deal",
       "title": "Update Deal",
-      "description": "Asks the person to confirm in the app before it acts. Edit a deal's details (title, value, expected close, contact, followers, chance of winning); only the fields you name.",
+      "description": "Asks the person to confirm in the app before it acts. Edit a deal's title, description, value, close date, contact, followers or win chance, or move it to another pipeline.",
       "annotations": {
         "title": "Update Deal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_deal_generator",
+      "title": "Update Deal Generator",
+      "description": "Asks the person to confirm in the app before it acts. Change a deal generator's titles, value, stage in its pipeline, category, due date, followers or Worlds.",
+      "annotations": {
+        "title": "Update Deal Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -5084,6 +5684,18 @@
       }
     },
     {
+      "name": "update_invoice_generator",
+      "title": "Update On-Demand Invoice Generator",
+      "description": "Asks the person to confirm in the app before it acts. Change an On-Demand Invoice Generator as its edit form saves it. It issues, emails and charges nothing.",
+      "annotations": {
+        "title": "Update On-Demand Invoice Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_item",
       "title": "Update Item",
       "description": "Asks the person to confirm in the app before it acts. Change a saved item's fields, pricing options, discount or tax; only what you name. Invoiced lines keep their price.",
@@ -5096,9 +5708,45 @@
       }
     },
     {
+      "name": "update_kb_article",
+      "title": "Update Knowledge Base Article",
+      "description": "Asks the person to confirm in the app before it acts. Change a knowledge base article's details, knowledge base, category or Featured, or publish it. Only fields you name.",
+      "annotations": {
+        "title": "Update Knowledge Base Article",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_knowledge_base",
+      "title": "Update Knowledge Base",
+      "description": "Asks the person to confirm in the app before it acts. Rename a knowledge base or change its address or description; saves a Draft one. Only fields you name.",
+      "annotations": {
+        "title": "Update Knowledge Base",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_menu_item",
+      "title": "Update Menu Item",
+      "description": "Asks the person to confirm in the app before it acts. Change a menu item's label, icon, new-tab switch, link, click automation or who sees it (only the fields you name).",
+      "annotations": {
+        "title": "Update Menu Item",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_note",
       "title": "Update Note",
-      "description": "Asks the person to confirm in the app before it acts. Change a note's message or title, as the note screen lets the person asking. Who can see it is not touched.",
+      "description": "Asks the person to confirm in the app before it acts. Change a note's message, title or date, keep it a draft or publish it, and email it to its readers; who sees it stays.",
       "annotations": {
         "title": "Update Note",
         "readOnlyHint": false,
@@ -5120,11 +5768,35 @@
       }
     },
     {
+      "name": "update_portal_page",
+      "title": "Update Portal Page",
+      "description": "Asks the person to confirm in the app before it acts. Change a portal page: its content blocks, who sees it, its menu groups, titles and display.",
+      "annotations": {
+        "title": "Update Portal Page",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_project",
       "title": "Update Project",
-      "description": "Asks the person to confirm in the app before it acts. Change a project's details, leader, rate, billing, Custom Fields; add assigned people (emailed) or take them off (bell).",
+      "description": "Asks the person to confirm in the app before it acts. Change a project's status, details, leader, rate, billing, Custom Fields; add assigned people (emailed) or remove them.",
       "annotations": {
         "title": "Update Project",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_project_generator",
+      "title": "Update Project Generator",
+      "description": "Asks the person to confirm in the app before it acts. Change a Project Generator as its edit form saves it: words, status, due dates, people, tasks, rates, Worlds, schedule.",
+      "annotations": {
+        "title": "Update Project Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -5137,6 +5809,18 @@
       "description": "Asks the person to confirm in the app before it acts. Change a draft proposal's title or due date, as the proposal editor lets the person asking. Its pages are not touched.",
       "annotations": {
         "title": "Update Draft Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_proposal_generator",
+      "title": "Update Proposal Generator",
+      "description": "Asks the person to confirm in the app before it acts. Change a Proposal Generator as its edit screen saves it: title, value and options, Worlds, switches, draft or Open.",
+      "annotations": {
+        "title": "Update Proposal Generator",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -5204,9 +5888,33 @@
       }
     },
     {
+      "name": "update_talk_topic",
+      "title": "Update Talk Topic",
+      "description": "Asks the person to confirm in the app before it acts. Change one Talk topic's title or type; only what you name changes.",
+      "annotations": {
+        "title": "Update Talk Topic",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_talk_topics",
+      "title": "Update Talk Topics",
+      "description": "Asks the person to confirm in the app before it acts. Change one or more Talk topics' status or tags, or pin or follow them for the person; only what you name changes.",
+      "annotations": {
+        "title": "Update Talk Topics",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_task",
       "title": "Update Task",
-      "description": "Asks the person to confirm in the app before it acts. Complete a task, hand it over, move its dates, project or phase; link, tag; set hourly rate, followers, approval, lock.",
+      "description": "Asks the person to confirm in the app before it acts. Complete a task, hand it over, move its dates, project or phase; link, tag; set priority, time, rate, followers, lock.",
       "annotations": {
         "title": "Update Task",
         "readOnlyHint": false,
@@ -5230,9 +5938,21 @@
     {
       "name": "update_team",
       "title": "Update Team",
-      "description": "Asks the person to confirm in the app before it acts. Change a team's name, description, or both. Team membership stays as it is.",
+      "description": "Asks the person to confirm in the app before it acts. Change a team's name or description, or add staff to it and take members off it.",
       "annotations": {
         "title": "Update Team",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_ticket",
+      "title": "Update Support Ticket",
+      "description": "Asks the person to confirm in the app before it acts. Change a support conversation's status, priority or tags; only what you name changes, and no client is emailed.",
+      "annotations": {
+        "title": "Update Support Ticket",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -5254,7 +5974,7 @@
     {
       "name": "update_time_entry",
       "title": "Update Time Entry",
-      "description": "Asks the person to confirm in the app before it acts. Correct one stretch of a timer by ID. A running stretch or one already on an invoice cannot be changed.",
+      "description": "Asks the person to confirm in the app before it acts. Correct a timer stretch by ID, or a whole sitting's unbilled time, which can permanently delete stretches it passes.",
       "annotations": {
         "title": "Update Time Entry",
         "readOnlyHint": false,
