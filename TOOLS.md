@@ -16,7 +16,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Deals](#deals) (28)
 - [Projects and tasks](#projects-and-tasks) (51)
 - [Time tracking](#time-tracking) (22)
-- [Invoicing and payments](#invoicing-and-payments) (65)
+- [Invoicing and payments](#invoicing-and-payments) (64)
 - [Expenses](#expenses) (9)
 - [Documents and signatures](#documents-and-signatures) (22)
 - [Support](#support) (18)
@@ -32,7 +32,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Appointments and reminders](#appointments-and-reminders) (10)
 - [Messaging](#messaging) (5)
 - [Branding](#branding) (1)
-- [Portal pages and dashboards](#portal-pages-and-dashboards) (6)
+- [Portal pages and dashboards](#portal-pages-and-dashboards) (7)
 - [Custom fields](#custom-fields) (2)
 - [Reputation](#reputation) (17)
 - [Talk](#talk) (26)
@@ -228,7 +228,6 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `create_invoice_draft` | Create Draft Invoice | Draft an invoice for a client. It is never sent; a person decides that. | Changes data |
 | `create_invoice_generator` | Create On-Demand Invoice Generator | Create an On-Demand Invoice Generator with its lines and billing options. It issues, emails and charges nothing. | Changes data, asks first |
 | `create_item` | Create Item | Add an Item, a tax or a discount to the account's catalog, offered by every invoice and estimate picker. | Changes data, asks first |
-| `create_menu_item` | Create Menu Item | Add a menu item: a page, address, form, automation, client screen or a group of sub-items, and who sees it. | Changes data, asks first |
 | `create_package` | Create Package | Add a package: Items and add-ons sold together at one price, one-time or on a subscription plan. | Changes data, asks first |
 | `create_proposal` | Create Draft Proposal | Draft a proposal: a document of pages, not a bill. It is never sent. | Changes data |
 | `create_proposal_generator` | Create Proposal Generator | Create a proposal generator: written pages, a Choose Items block of Items and the editor's options. Sends nothing. | Changes data, asks first |
@@ -533,6 +532,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | Name | Title | What it does | Kind |
 |---|---|---|---|
 | `create_dashboard` | Create Dashboard | Create a client or staff dashboard with blocks and look, for chosen people, Circles, Teams or roles, or as the default. | Changes data, asks first |
+| `create_menu_item` | Create Menu Item | Add a menu item: a page, address, form, automation, client screen or a group of sub-items, and who sees it. | Changes data, asks first |
 | `create_portal_page` | Create Portal Page | Create a portal page with its content blocks, who sees it in their menu, its Page Options and look. It emails nobody. | Changes data, asks first |
 | `create_sales_dashboard` | Create Sales Room Generator | Add a draft Sales Room Generator with its pages, its On Generation delivery and who is told when a room is viewed. | Changes data, asks first |
 | `find_dashboard` | Find Dashboards | Find or list dashboards by title, last change or fallback, with who each is assigned to. Use before adding one. | Read |
