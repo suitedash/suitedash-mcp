@@ -44,7 +44,7 @@ Only use Tools that show up in the live tool list. Each person sees only the Too
 ## How changes work
 
 - Finding and reading never ask.
-- Five creates run without asking, because only staff can see them: a draft Invoice, a draft Estimate, a draft Proposal, an Expense and a Circle.
+- A few staff-only steps run without asking, such as recording an Expense, copying a draft Invoice, Estimate or Proposal, or noting a Watch request. Creating a new draft Invoice, Estimate or Proposal asks first.
 - Every other create, change or delete asks the user first, and anything that emails a Client asks first.
 - It never charges a card or sends funds. Recording a payment, changing a balance or canceling a Subscription asks first.
 
