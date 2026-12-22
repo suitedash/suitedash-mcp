@@ -40,26 +40,34 @@ Just ask in plain words. A few to try:
 
 ## Tools
 
-More than 200 tools across 25+ toolkits. The full list is in [TOOLS.md](TOOLS.md), and your app always loads the live list when it connects. Each Tool does what a screen in your portal does:
+More than 400 tools across 25+ toolkits. The full list is in [TOOLS.md](TOOLS.md), and your app always loads the live list when it connects. Each Tool does what a screen in your portal does:
 
 | Area | What it covers |
 |---|---|
-| CRM | Find, read, create, update and delete Contacts, Companies and Notes; add or remove Tags on Contacts and Companies; manage Circles; link a Contact to a Company; convert a Contact's Role; set Follow-ups; send a Portal Access Invitation; link a text conversation from an unknown number to a Contact |
+| CRM | Find, read, create, update and delete Contacts, Companies and Notes; add or remove Tags on Contacts and Companies; manage Circles; link a Contact to a Company; convert a Contact's Role; set Follow-ups; send a Portal Access Invitation; link a text conversation from an unknown number to a Contact; merge duplicate Contacts or Companies |
 | Projects and Tasks | Find, read, create, update, archive and delete Projects and Tasks; apply a Project Template; manage subtasks, comments, followers, dependencies and repeats; handle Work Requests |
-| Office | Find and read Invoices, Estimates, Proposals, Documents, Payments, Subscriptions and Items; create and update Invoice drafts, Estimates and Proposals; send an Invoice or an Estimate and resend an open Invoice; create a Document from a template, send it for signature, remind its signers or void it; record a payment; read or adjust a Client's prepaid balance; track Expenses; generate and manage Sales Rooms |
-| Deals | Find, create, update, move, close and reopen Deals, and read the Deal forecast |
+| Office | Find and read Invoices, Estimates, Proposals, Documents, Payments, Subscriptions and Items; create and update Invoice drafts, Estimates and Proposals; send an Invoice or an Estimate and resend an open Invoice; create a Document from a template, send it for signature, remind its signers or void it; record a payment; read or adjust a Client's prepaid balance; track Expenses; generate and manage Sales Rooms; duplicate, approve, archive, restore or void Invoices and Estimates; convert an Estimate to an Invoice; pause or waive late fees; create Invoice, Estimate and Proposal Generators, Subscription Plans, Packages and Add-ons |
+| Deals | Find, create, update, move, close and reopen Deals, one or several at once; add Deal notes; read the Deal forecast and activity; manage Pipelines and Deal Generators; export Deals |
 | Time tracking | Start, pause, resume and complete Timers, one or several at once; log time and correct Time Entries; read a timesheet week; bill one Timer or several onto one Invoice |
-| Marketing | Find and read Campaigns, Audiences and Email Cannons; create an Audience and add people to it; send or schedule a Campaign; activate, test and send an Email Cannon |
-| Onboarding | Read a person's FLOW and Checklist progress; assign a FLOW or a Checklist; reply to a FLOW help request; complete a Checklist step |
+| Marketing | Find and read Campaigns, Audiences and Email Cannons; create an Audience and add people to it; send or schedule a Campaign; activate, test and send an Email Cannon; build Drip Sequences, Email Templates and Landing Pages; find local businesses with Target Audience and add them as Leads |
+| Onboarding | Read a person's FLOW and Checklist progress; assign a FLOW or a Checklist; reply to a FLOW help request; complete a Checklist step; create FLOWs, Checklists, Auto-Templates and Schedules; read and change the automations that run when something happens, and edit Auto-Templates |
 | Quizzes | Find Quizzes and read results; assign a Quiz or remove people from it; adjust attempts; archive a Quiz |
 | Support | Find and read Support Tickets; create one; reply; add an internal note; assign, tag, and set status or priority |
 | Staff and Teams | Find and read colleagues and Teams, add or update a Staff member, and manage Teams |
 | Reports | Run reports such as Sales Pipeline, Invoice Status, Payments Received, Profit and Loss, Timesheets and Overdue Tasks |
+| Reputation | Ask Clients for reviews, manage your review sites, and publish or hide review answers |
+| Client Talk | Start, reply to, snooze, tag and close Talk topics; record decisions; ask a Client to approve |
+| Text messages | Find and read text conversations, record text consent, and send a text |
+| Appointments and reminders | Find appointments and calendars, create Appointment and Meeting Generators, and manage reminders |
+| Portal setup | Create Forms, Portal Pages, Dashboards, Custom Fields, Tags, Categories, Community Spaces, LMS Products and Webhooks; read, update, copy, reorder or delete Portal Pages, Dashboards and Menu Items; claim your account's web address |
+| Knowledge Base | Find, read, create, update, move, reorder and delete Knowledge Bases, articles and article templates |
+| Silos | List and search the Silos you can see |
+| Watches | Set up a Watch, so an Agent acts for you each time a chosen moment happens |
 | Skills | List the Skills enabled for you and open one. Your A.I. app follows the Skill's written steps using the Tools above. SuiteDash runs no Agent and calls no A.I. model for it. |
 
 Some Tools also need your plan to include that feature. For example, the Proposal Tools need Proposals, the Deal Tools need Deals and the Support Tools need Support Tickets. Each person is offered only the Tools an admin switched on for them that the account's plan includes.
 
-What it doesn't do: set up your Custom URL, Payment Gateways, Forms or FLOWs. It can't see any other SuiteDash account.
+What it doesn't do: set up your Custom URL, Payment Gateways or email sending. It can't see any other SuiteDash account.
 
 ## Who can use it
 
@@ -180,7 +188,7 @@ Add a remote MCP server using Streamable HTTP with only the address `https://app
 **Does it ask before it changes something?**
 
 - Finding and reading never ask. They change nothing.
-- Five creates run without asking, because what they make is visible only to your staff: a draft Invoice, a draft Estimate, a draft Proposal, an Expense and a Circle. No Client sees them until someone on your team acts on them.
+- A few staff-only steps run without asking, such as recording an Expense, copying a draft Invoice, Estimate or Proposal, or noting a Watch request. No Client sees these until someone on your team acts on them. Creating a new draft Invoice, Estimate or Proposal asks first.
 - Every other create, change or delete asks you first. Your A.I. app shows the request and waits for you to approve it.
 - Anything that emails a Client asks first.
 - It never charges a card or sends funds. Recording a payment, changing a balance or canceling a Subscription asks you first.
