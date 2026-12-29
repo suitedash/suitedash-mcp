@@ -27,6 +27,7 @@
     "delete_automation_email": "Marketing",
     "create_automation": "Checklists and flows",
     "create_schedule": "Checklists and flows",
+    "update_schedule": "Checklists and flows",
     "create_accumulating_generator": "Invoicing and payments",
     "create_recurring_generator": "Invoicing and payments",
     "create_file_request": "Documents and signatures",
