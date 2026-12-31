@@ -286,7 +286,7 @@
     {
       "name": "add_website_redirections",
       "title": "Add Website Redirections",
-      "description": "Add up to 100 Redirections to a Website, each leading to a page, a Knowledge Base home, a category or an article.",
+      "description": "Create up to 100 Redirections on a Website, each leading an old address to a page, Knowledge Base, category or article.",
       "annotations": {
         "title": "Add Website Redirections",
         "readOnlyHint": false,
@@ -305,6 +305,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "answer_client_tax_alert",
+      "title": "Set Client Tax Alert Answer",
+      "description": "Apply the tax a client's reverse-charge alert suggests, stop the alert for the client, or turn it back on.",
+      "annotations": {
+        "title": "Set Client Tax Alert Answer",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -730,7 +742,7 @@
     {
       "name": "change_automations",
       "title": "Update Automations",
-      "description": "Change the steps run when one automation trigger fires on a form, invoice or project: add, drop, move, switch off or on. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
+      "description": "Change the steps an automation trigger runs (form, invoice, project, first sign-in): add, drop, move, switch off or on. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
       "annotations": {
         "title": "Update Automations",
         "readOnlyHint": false,
@@ -805,6 +817,18 @@
       "description": "Change one Website's header menu: add, rename, re-point, move or remove items, or how the header shows it. Items not named stay as they are. The portal's own main menu is a different menu.",
       "annotations": {
         "title": "Update Website Menu",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "check_client_vat_number",
+      "title": "Run VAT Number Check",
+      "description": "Check a client's saved VAT number again in VIES, the EU register, and get the new answer. Each check counts toward the account's hourly limit, shared with Check Again on the client's form.",
+      "annotations": {
+        "title": "Run VAT Number Check",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -970,7 +994,7 @@
     {
       "name": "create_accumulating_generator",
       "title": "Create Accumulating Invoice Generator",
-      "description": "Create an accumulating invoice generator: repeat rule, lines, billing options, applied or direct. Issues nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "description": "Create an accumulating invoice generator: repeat rule, lines, billing options, applied or direct. Issues nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. When the default taxes of those it invoices differ, the answer says in taxes_differ which tax, if any, all of them are charged.",
       "annotations": {
         "title": "Create Accumulating Invoice Generator",
         "readOnlyHint": false,
@@ -1102,7 +1126,7 @@
     {
       "name": "create_company",
       "title": "Create Company",
-      "description": "Add a company to the CRM, represented by an existing contact, or import an attached CSV file of companies. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "description": "Add a company to the CRM, represented by an existing contact, with tax details, or import an attached CSV of companies. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
       "annotations": {
         "title": "Create Company",
         "readOnlyHint": false,
@@ -1114,7 +1138,7 @@
     {
       "name": "create_contact",
       "title": "Create Contact",
-      "description": "Add a person to the CRM, optionally at an existing company, or import an attached CSV of contacts. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "description": "Add a person to the CRM, optionally at an existing company, with tax details, or import an attached CSV of contacts. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
       "annotations": {
         "title": "Create Contact",
         "readOnlyHint": false,
@@ -1390,7 +1414,7 @@
     {
       "name": "create_invoice_draft",
       "title": "Create Draft Invoice",
-      "description": "Draft an invoice for a client. It is not sent now; send_at schedules its send and recurring sets Make Recurring for it. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
+      "description": "Draft an invoice for a client, by item or hours. Not sent now; send_at schedules a send, recurring sets Make Recurring. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
       "annotations": {
         "title": "Create Draft Invoice",
         "readOnlyHint": false,
@@ -1678,7 +1702,7 @@
     {
       "name": "create_recurring_generator",
       "title": "Create Recurring Invoice Generator",
-      "description": "Create a recurring invoice generator: lines, repeat rule, billing options, applied or direct. Issues nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "description": "Create a recurring invoice generator: lines, repeat rule, billing options, applied or direct. Issues nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. When the default taxes of those it invoices differ, the answer says in taxes_differ which tax, if any, all of them are charged.",
       "annotations": {
         "title": "Create Recurring Invoice Generator",
         "readOnlyHint": false,
@@ -2134,7 +2158,7 @@
     {
       "name": "delete_item",
       "title": "Delete Item",
-      "description": "Delete a saved item no longer sold, with its automations, or an expense item; invoiced lines stay. No tax or discount.",
+      "description": "Delete a saved item with its automations, an expense item, or taxes, by kind; invoiced lines stay. No discount.",
       "annotations": {
         "title": "Delete Item",
         "readOnlyHint": false,
@@ -3130,7 +3154,7 @@
     {
       "name": "find_item",
       "title": "Find Items",
-      "description": "Find or list items, or expense items with kind expense, by name, oldest or newest first, as their lists offer them.",
+      "description": "Find or list items, expense items or taxes (by kind), by name, oldest or newest first, as their lists offer them.",
       "annotations": {
         "title": "Find Items",
         "readOnlyHint": true,
@@ -4234,7 +4258,7 @@
     {
       "name": "read_client_accounting_contact",
       "title": "Read Xero Contact Link",
-      "description": "Read which Xero contact a customer's contact or company record is tied to, and search Xero's active contacts.",
+      "description": "Check whether a contact or company record is linked to Xero, and to which Xero contact; search Xero's active contacts.",
       "annotations": {
         "title": "Read Xero Contact Link",
         "readOnlyHint": true,
@@ -4270,7 +4294,7 @@
     {
       "name": "read_company",
       "title": "Get Company Details",
-      "description": "Read one company in full, custom fields included and its Timeline when asked, as the person asking could open it.",
+      "description": "Read one company in full: Custom Fields, tax details (VAT number, status, Default Tax), and its Timeline when asked.",
       "annotations": {
         "title": "Get Company Details",
         "readOnlyHint": true,
@@ -4280,9 +4304,21 @@
       }
     },
     {
+      "name": "read_company_info",
+      "title": "Read Company Info",
+      "description": "Read Company Info: address, Business Country, legal details, time zone, date format, password and two-factor rules.",
+      "annotations": {
+        "title": "Read Company Info",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_contact",
       "title": "Get Contact Details",
-      "description": "Read one contact in full (custom fields, companies, and its Timeline when asked) as the person asking could open it.",
+      "description": "Read one contact in full: Custom Fields, companies, tax details (VAT number, status, Default Tax), Timeline when asked.",
       "annotations": {
         "title": "Get Contact Details",
         "readOnlyHint": true,
@@ -4414,7 +4450,7 @@
     {
       "name": "read_estimate",
       "title": "Get Estimate Details",
-      "description": "Read one estimate: lines, totals, paid, balance due, notes and Custom Fields, when the person's estimate list shows it. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read one estimate: lines, totals, paid, balance due, notes, Custom Fields, and the tax and legal details it prints. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Estimate Details",
         "readOnlyHint": true,
@@ -4486,7 +4522,7 @@
     {
       "name": "read_invoice",
       "title": "Get Invoice Details",
-      "description": "Read an invoice the person's invoice list shows: lines, totals, paid, balance due, notes, Custom Fields and payment log. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read one invoice: lines, totals, balance due, notes, Custom Fields, payment log, reverse charge, tax and legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Invoice Details",
         "readOnlyHint": true,
@@ -4496,9 +4532,21 @@
       }
     },
     {
+      "name": "read_invoice_settings",
+      "title": "Read Invoice Settings",
+      "description": "Read Invoice Settings: alerts asking about reverse charge, currency, next number, tax, reminders, late fees, terms.",
+      "annotations": {
+        "title": "Read Invoice Settings",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_item",
       "title": "Get Item Details",
-      "description": "Read one catalog item, or with kind expense one expense item (rate, quantity, discount, tax), as its screen shows it. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings.",
+      "description": "Read one catalog item, expense item or tax (by kind): price, rate, discount, quantity, a tax's printed wording and more. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings.",
       "annotations": {
         "title": "Get Item Details",
         "readOnlyHint": true,
@@ -4844,6 +4892,18 @@
       }
     },
     {
+      "name": "read_two_factor_coverage",
+      "title": "Read Two-Factor Coverage",
+      "description": "List which staff or clients still lack two-factor authentication (2FA, a second step), or use it, and count both.",
+      "annotations": {
+        "title": "Read Two-Factor Coverage",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_website_menu",
       "title": "Read Website Menu",
       "description": "Read one Website's header menu, its items and settings. The portal's own main menu is a different menu.",
@@ -5146,7 +5206,7 @@
     {
       "name": "remove_website_page",
       "title": "Remove Website Page",
-      "description": "Take a page or a Knowledge Base off a Website, with the menu items that open it. The page itself stays in the account.",
+      "description": "Take a page or Knowledge Base off a Website with its menu items and sub-items. Other links and the page itself stay.",
       "annotations": {
         "title": "Remove Website Page",
         "readOnlyHint": false,
@@ -6008,6 +6068,18 @@
       }
     },
     {
+      "name": "send_two_factor_reminder",
+      "title": "Remind About Two-Factor Setup",
+      "description": "Email a reminder to set up two-factor authentication (2FA) to one person, or to all staff or clients without it.",
+      "annotations": {
+        "title": "Remind About Two-Factor Setup",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "set_circle_status",
       "title": "Set Circle Status",
       "description": "Switch one Circle, or several at once, on or off; off takes its portal access from its members. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
@@ -6646,7 +6718,7 @@
     {
       "name": "update_company",
       "title": "Update Company",
-      "description": "Change a company's details, logos, address, temporary email, Circles, WORLDs, tags or Custom Fields; Bulk Edit several. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "description": "Change a company record: details, logos, address, VAT number, tax, Circles, WORLDs, tags, Custom Fields; Bulk Edit many. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
       "annotations": {
         "title": "Update Company",
         "readOnlyHint": false,
@@ -6656,9 +6728,21 @@
       }
     },
     {
+      "name": "update_company_info",
+      "title": "Update Company Info",
+      "description": "Change the account's Company Info: set Business Country, address, legal details, logo, 24-hour clock, time zone, dates.",
+      "annotations": {
+        "title": "Update Company Info",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_contact",
       "title": "Update Contact",
-      "description": "Change a contact's details, picture, address, tags, salespeople, coordinator, WORLDs or Custom Fields; Bulk Edit many. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
+      "description": "Change a contact's details, picture, address, tax details, tags, salespeople, WORLDs or Custom Fields; Bulk Edit many. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
       "annotations": {
         "title": "Update Contact",
         "readOnlyHint": false,
@@ -6721,6 +6805,18 @@
       "description": "Replace a draft contract or document's whole content with body; without body, it returns the content, changing nothing.",
       "annotations": {
         "title": "Update Draft Document",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_document_tax_details",
+      "title": "Update Document Tax Details",
+      "description": "Change or put back a legal detail, the client VAT number or the supply date that one invoice or estimate prints.",
+      "annotations": {
+        "title": "Update Document Tax Details",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -6838,7 +6934,7 @@
     {
       "name": "update_invoice_draft",
       "title": "Update Draft Invoice",
-      "description": "Change a draft invoice's details, lines, taxes or Custom Fields; schedule, move or end its send; or make it recurring.",
+      "description": "Change a draft invoice: details, lines, tax, reverse charge, Custom Fields; schedule or end its send; or make it recur.",
       "annotations": {
         "title": "Update Draft Invoice",
         "readOnlyHint": false,
@@ -6874,7 +6970,7 @@
     {
       "name": "update_item",
       "title": "Update Item",
-      "description": "Change a saved or expense item's fields, pricing options, discount or tax; only what you name. Invoiced prices stay. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
+      "description": "Change an item, expense item or tax (by kind): fields, price, rate, discount; only what you name. Invoiced prices stay. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
       "annotations": {
         "title": "Update Item",
         "readOnlyHint": false,
@@ -7081,6 +7177,18 @@
       "description": "Change a saved report of My Reports: its title, choices and sharing, its favorite star and its place in the list.",
       "annotations": {
         "title": "Update Saved Report",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_sign_in_rules",
+      "title": "Update Sign-in Rules",
+      "description": "Change password rules (characters, numbers), require two-factor (2FA) of staff or clients, hide the Integrations menu.",
+      "annotations": {
+        "title": "Update Sign-in Rules",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
