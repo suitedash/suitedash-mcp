@@ -57,6 +57,14 @@
     "delete_menu_item": "Portal pages and dashboards",
     "reorder_menu_items": "Portal pages and dashboards",
     "create_price_bump": "Invoicing and payments",
+    "read_company_info": "Account settings",
+    "update_company_info": "Account settings",
+    "update_sign_in_rules": "Account settings",
+    "read_two_factor_coverage": "Account settings",
+    "send_two_factor_reminder": "Account settings",
+    "check_client_vat_number": "CRM",
+    "answer_client_tax_alert": "CRM",
+    "update_document_tax_details": "Invoicing and payments",
     "create_tag": "Account settings"
   },
   "areas": [
