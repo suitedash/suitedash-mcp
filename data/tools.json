@@ -3058,7 +3058,7 @@
     {
       "name": "find_accounting_invoices",
       "title": "Find Invoices in Accounting",
-      "description": "List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed.",
+      "description": "List invoices as Xero holds them, paid, unpaid or due, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed.",
       "annotations": {
         "title": "Find Invoices in Accounting",
         "readOnlyHint": true,
@@ -3454,7 +3454,7 @@
     {
       "name": "find_invoice_generators",
       "title": "Find On-Demand Invoice Generators",
-      "description": "Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Find or list On-Demand Invoice Generators by title, or read one by id: lines with Xero Sales Accounts, billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Find On-Demand Invoice Generators",
         "readOnlyHint": true,
@@ -4798,7 +4798,7 @@
     {
       "name": "read_estimate",
       "title": "Get Estimate Details",
-      "description": "Read one estimate: lines, totals, paid, balance due, notes, Custom Fields, and the tax and legal details it prints. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read an estimate: lines, Xero Sales Accounts, total, paid, balance due, notes, Custom Fields, printed tax/legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Estimate Details",
         "readOnlyHint": true,
@@ -4810,7 +4810,7 @@
     {
       "name": "read_estimate_generator",
       "title": "Read On-Demand Estimate Generator",
-      "description": "Read an On-Demand Estimate Generator by id with its lines, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read an On-Demand Estimate Generator by id: lines with Xero Sales Accounts, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Read On-Demand Estimate Generator",
         "readOnlyHint": true,
@@ -4906,7 +4906,7 @@
     {
       "name": "read_invoice",
       "title": "Get Invoice Details",
-      "description": "Read one invoice: lines, totals, balance due, notes, Custom Fields, payment log, reverse charge, tax and legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read an invoice: lines, Xero Sales Accounts, total, balance, notes, tax, legal, payments, reverse charge, Custom Fields. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Invoice Details",
         "readOnlyHint": true,
@@ -4930,7 +4930,7 @@
     {
       "name": "read_item",
       "title": "Get Item Details",
-      "description": "Read one catalog item, expense item or tax (by kind): price, rate, discount, quantity, a tax's printed wording and more. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings.",
+      "description": "Read a catalog/expense item or tax (by kind): price, rate, quantity, discount, Xero Sales Account, printed tax wording. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings.",
       "annotations": {
         "title": "Get Item Details",
         "readOnlyHint": true,
@@ -5110,7 +5110,7 @@
     {
       "name": "read_recurring_generator",
       "title": "Get Recurring Invoice Generator",
-      "description": "Read one Recurring or Accumulating Invoice Generator: schedule, next billing date, clients, lines, totals and AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read a Recurring or Accumulating Invoice Generator: next billing date, clients, lines with Xero Sales Accounts, AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Recurring Invoice Generator",
         "readOnlyHint": true,
@@ -7474,7 +7474,7 @@
     {
       "name": "update_invoice_draft",
       "title": "Update Draft Invoice",
-      "description": "Change a draft invoice: details, lines, tax, reverse charge, Custom Fields; schedule or end its send; or make it recur.",
+      "description": "Edit a draft's details, lines, sales accounts, tax, reverse charge, Custom Fields; schedule/end its send; make it recur.",
       "annotations": {
         "title": "Update Draft Invoice",
         "readOnlyHint": false,
@@ -7486,7 +7486,7 @@
     {
       "name": "update_invoice_generator",
       "title": "Update On-Demand Invoice Generator",
-      "description": "Change an On-Demand Invoice Generator as its edit form saves it. It issues, emails and charges nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
+      "description": "Change an On-Demand Invoice Generator, sales accounts of its lines included. It issues, emails and charges nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
       "annotations": {
         "title": "Update On-Demand Invoice Generator",
         "readOnlyHint": false,
