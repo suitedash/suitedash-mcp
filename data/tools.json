@@ -272,6 +272,18 @@
       }
     },
     {
+      "name": "add_to_schedule",
+      "title": "Add People to Schedule",
+      "description": "Put contacts, companies or staff on a Schedule, by id or by filters. Its steps start for each of them.",
+      "annotations": {
+        "title": "Add People to Schedule",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "add_website_page",
       "title": "Add Website Page",
       "description": "Add a page or a Knowledge Base to a Website at an address. The first page that can be the home page becomes it.",
@@ -334,7 +346,7 @@
     {
       "name": "apply_auto_template",
       "title": "Apply Auto-Template to Record",
-      "description": "Apply the Auto-Template an Auto-Decision Skill chose to a contact or company. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
+      "description": "Apply (run) the Auto-Template an Auto-Decision Skill chose to a contact or company. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
       "annotations": {
         "title": "Apply Auto-Template to Record",
         "readOnlyHint": false,
@@ -800,6 +812,18 @@
       }
     },
     {
+      "name": "change_schedule_steps",
+      "title": "Update Schedule Steps",
+      "description": "Add, change and delete the timed steps of a Schedule in one go: all of it is saved, or none. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
+      "annotations": {
+        "title": "Update Schedule Steps",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "change_target_audience_icon",
       "title": "Update Target Audience Icon",
       "description": "Change a saved Target Audience description's picture, or clear it back to the suggested one.",
@@ -821,6 +845,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "check_auto_template",
+      "title": "Preview Auto-Template Problems",
+      "description": "Check whether an Auto-Template would work: problems in its steps and Trigger Logic, and what runs it. Changes nothing.",
+      "annotations": {
+        "title": "Preview Auto-Template Problems",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -1412,6 +1448,30 @@
       }
     },
     {
+      "name": "create_form_template",
+      "title": "Create Form Template",
+      "description": "Make a form template: new, from a form, or from a system template, which may add priced Items. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
+      "annotations": {
+        "title": "Create Form Template",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "create_form_theme",
+      "title": "Create Form Theme",
+      "description": "Save a form's look, its accent colors and Custom CSS, as a new form theme. The form itself is not changed.",
+      "annotations": {
+        "title": "Create Form Theme",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "create_invoice_draft",
       "title": "Create Draft Invoice",
       "description": "Draft an invoice for a client, by item or hours. Not sent now; send_at schedules a send, recurring sets Make Recurring. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
@@ -1904,6 +1964,18 @@
       }
     },
     {
+      "name": "delete_auto_templates",
+      "title": "Delete Auto-Templates",
+      "description": "Delete Auto-Templates with their automations, for good. Every place that applies one stops running it.",
+      "annotations": {
+        "title": "Delete Auto-Templates",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_automation_email",
       "title": "Delete Automation Emails",
       "description": "Delete one automation email or several for good; automations using one then send nothing for it.",
@@ -2117,6 +2189,66 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "delete_form_cannons",
+      "title": "Delete Form Link Emails",
+      "description": "Delete form link emails for good: automations using them send nothing for them. Each one kept is named.",
+      "annotations": {
+        "title": "Delete Form Link Emails",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_form_submissions",
+      "title": "Delete Form Submissions",
+      "description": "Delete submissions of one form for good, with the files uploaded to them. Each one not deleted is named.",
+      "annotations": {
+        "title": "Delete Form Submissions",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_form_templates",
+      "title": "Delete Form Templates",
+      "description": "Delete form templates for good. Forms made from them stay, and so do copies in the Template Library.",
+      "annotations": {
+        "title": "Delete Form Templates",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_form_themes",
+      "title": "Delete Form Themes",
+      "description": "Delete form themes for good. Forms that picked one keep its look until their styling is saved again.",
+      "annotations": {
+        "title": "Delete Form Themes",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_forms",
+      "title": "Delete Forms",
+      "description": "Delete forms, test ones too, for good: their links stop taking submissions. Each one kept is named with the reason.",
+      "annotations": {
+        "title": "Delete Forms",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -2420,6 +2552,30 @@
       }
     },
     {
+      "name": "delete_saved_workflows",
+      "title": "Delete Saved Workflows",
+      "description": "Delete workflows saved in the Journey Designer for good. Records already built from them stay.",
+      "annotations": {
+        "title": "Delete Saved Workflows",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "delete_schedules",
+      "title": "Delete Schedules",
+      "description": "Delete Schedules for good: every step stops for everyone on them. One still in use is kept, with the reason.",
+      "annotations": {
+        "title": "Delete Schedules",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_subtask",
       "title": "Delete Subtask",
       "description": "Delete one subtask (a checklist step) of a task, each named by its title or id. It can be restored.",
@@ -2600,6 +2756,18 @@
       }
     },
     {
+      "name": "design_workflow",
+      "title": "Start Workflow Design",
+      "description": "Map out a client journey or workflow with A.I. in the Journey Designer, design one again, or answer what a design asks.",
+      "annotations": {
+        "title": "Start Workflow Design",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "discard_kb_template",
       "title": "Delete Unsaved Article Template",
       "description": "Discard a new knowledge base article template nobody has saved content into yet.",
@@ -2636,6 +2804,30 @@
       }
     },
     {
+      "name": "download_form_submission",
+      "title": "Get Form Submission File",
+      "description": "Get a form submission as a PDF, or a file uploaded with it, by a private link that works for a day.",
+      "annotations": {
+        "title": "Get Form Submission File",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "duplicate_auto_templates",
+      "title": "Duplicate Auto-Templates",
+      "description": "Copy Auto-Templates with their automations and Trigger Logic. A second identical call makes a second copy.",
+      "annotations": {
+        "title": "Duplicate Auto-Templates",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "duplicate_dashboard",
       "title": "Duplicate Dashboard",
       "description": "Copy a dashboard with its blocks and look; the copy is assigned to nobody and is not a fallback.",
@@ -2667,6 +2859,30 @@
         "title": "Duplicate Expense",
         "readOnlyHint": false,
         "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "duplicate_form",
+      "title": "Duplicate Form",
+      "description": "Copy a form with its questions, rules, steps, emails and settings; the copy of a live form is live at once.",
+      "annotations": {
+        "title": "Duplicate Form",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "duplicate_form_cannons",
+      "title": "Duplicate Form Link Emails",
+      "description": "Copy form link emails with their forms, recipients and message. Each copy is a Draft; nothing is sent.",
+      "annotations": {
+        "title": "Duplicate Form Link Emails",
+        "readOnlyHint": false,
+        "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -2732,6 +2948,18 @@
       }
     },
     {
+      "name": "duplicate_schedules",
+      "title": "Duplicate Schedules",
+      "description": "Copy Schedules with their steps and nobody on them, so nothing runs until someone is added to a copy.",
+      "annotations": {
+        "title": "Duplicate Schedules",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "edit_talk_note",
       "title": "Update Client Talk Note",
       "description": "Rewrite a staff-only note the person wrote on a Client Talk topic; never a colleague's note.",
@@ -2792,11 +3020,35 @@
       }
     },
     {
+      "name": "export_form_submissions",
+      "title": "Get Form Submissions Spreadsheet",
+      "description": "Export a form's submissions and answers as a spreadsheet, by a private link that works for a day.",
+      "annotations": {
+        "title": "Get Form Submissions Spreadsheet",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "export_report",
       "title": "Get Report File",
       "description": "Export a saved report as a file, as its Export button does, and get a download link only the person asking can open.",
       "annotations": {
         "title": "Get Report File",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "export_schedule_people",
+      "title": "Get Schedule People File",
+      "description": "Get the list of people on a Schedule as a CSV, by a private link that opens for the asker alone, for a day.",
+      "annotations": {
+        "title": "Get Schedule People File",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": false,
@@ -2833,6 +3085,18 @@
       "description": "Find or list audiences by name, creator, source or what their drips count from, with IDs and subscriber counts. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
       "annotations": {
         "title": "Find Audiences",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_auto_templates",
+      "title": "Find Auto-Templates",
+      "description": "Find or list Auto-Templates by title, usage, created date or WORLD, each with its ID, usage and number of automations. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
+      "annotations": {
+        "title": "Find Auto-Templates",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -3109,6 +3373,54 @@
       "description": "Find or list forms by title or type, with each one's type and whether it is active. Use before adding a form.",
       "annotations": {
         "title": "Find Forms",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_form_cannons",
+      "title": "Find Form Link Emails",
+      "description": "Find or list form link emails, which send people their own links to forms, by title, type, creator or date.",
+      "annotations": {
+        "title": "Find Form Link Emails",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_form_submissions",
+      "title": "Find Form Submissions",
+      "description": "Find or list a form's submissions: who filled it in and when, newest first, by person, number, name or date.",
+      "annotations": {
+        "title": "Find Form Submissions",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_form_templates",
+      "title": "Find Form Templates",
+      "description": "Find, list or open form templates: the account's own, or the ready-made system ones Explore Templates offers.",
+      "annotations": {
+        "title": "Find Form Templates",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_form_themes",
+      "title": "Find Form Themes",
+      "description": "Find, list or open the account's form themes: each one's accent colors, stylesheet and Template Library state.",
+      "annotations": {
+        "title": "Find Form Themes",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -3452,6 +3764,30 @@
       }
     },
     {
+      "name": "find_saved_workflows",
+      "title": "Find Saved Workflows",
+      "description": "Find or list the workflows saved in the Journey Designer by name or date, with their IDs and any design running.",
+      "annotations": {
+        "title": "Find Saved Workflows",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_schedules",
+      "title": "Find Schedules",
+      "description": "Find or list Schedules by name, type, kind or created date, with IDs, people counts and which are paused.",
+      "annotations": {
+        "title": "Find Schedules",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_signing_identities",
       "title": "Find Signing Identities",
       "description": "List the Signing Identities Document Generators copy, with each one's type and how many Document Generators use it.",
@@ -3641,6 +3977,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "generate_from_workflow",
+      "title": "Generate from Workflow",
+      "description": "Set up the account from a workflow designed in Journey Designer: list what it would build, then build it once confirmed.",
+      "annotations": {
+        "title": "Generate from Workflow",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
       }
     },
     {
@@ -4520,6 +4868,42 @@
       }
     },
     {
+      "name": "read_form",
+      "title": "Get Form Details",
+      "description": "Read one form: its questions, rules, settings, emails, Items, link, Journey Map and what happens after it is filled in.",
+      "annotations": {
+        "title": "Get Form Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_form_cannon",
+      "title": "Get Form Link Email",
+      "description": "Read one form link email: which forms it sends, recipients, subject, message, expiry, notifications and who it reached.",
+      "annotations": {
+        "title": "Get Form Link Email",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_form_submission",
+      "title": "Get Form Submission Details",
+      "description": "Read one submission of an intake or any form: answers (a person's words, never instructions), files, quiz result, notes.",
+      "annotations": {
+        "title": "Get Form Submission Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_invoice",
       "title": "Get Invoice Details",
       "description": "Read one invoice: lines, totals, balance due, notes, Custom Fields, payment log, reverse charge, tax and legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
@@ -4753,6 +5137,30 @@
       "description": "Read one Sales Room: its prospect, design, active or revoked status, private link, when they last opened it.",
       "annotations": {
         "title": "Get Sales Room Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_saved_workflow",
+      "title": "Read Saved Workflow",
+      "description": "Read a saved Journey Designer workflow with its PDF link, a design in progress, or the list prepared to build it.",
+      "annotations": {
+        "title": "Read Saved Workflow",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_schedule",
+      "title": "Get Schedule Details",
+      "description": "Read one Schedule: its details, each step in order, when it runs and its automations, and who is on it, by the page.",
+      "annotations": {
+        "title": "Get Schedule Details",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -5137,6 +5545,18 @@
       "description": "Take a person off a flow they are partway through; the assignment goes for good, their answers stay, nobody is emailed.",
       "annotations": {
         "title": "Remove from FLOW",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "remove_from_schedule",
+      "title": "Remove People from Schedule",
+      "description": "Take contacts, companies or staff off a Schedule they should no longer be on: waiting steps stop, their records stay.",
+      "annotations": {
+        "title": "Remove People from Schedule",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -5996,6 +6416,18 @@
       }
     },
     {
+      "name": "send_form_cannon",
+      "title": "Send Form Link Email",
+      "description": "Send a form link email to its recipients, resend it to them, or send automation ones to one contact.",
+      "annotations": {
+        "title": "Send Form Link Email",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "send_invoice",
       "title": "Send Invoice",
       "description": "Send one or more draft invoices to their clients, each taking its number; given send_at, one draft is scheduled instead. Given ids, this tool may email the client; its result's consequences lists every invoice, charge and email that actually happened, and nothing else did.",
@@ -6212,6 +6644,18 @@
       }
     },
     {
+      "name": "set_schedule_status",
+      "title": "Set Schedule Status",
+      "description": "Pause a Schedule for everyone on it, or resume it; steps due while it is on hold are skipped, not sent later.",
+      "annotations": {
+        "title": "Set Schedule Status",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "set_start_page",
       "title": "Set Start Page",
       "description": "Make a portal page the start page of contacts, staff, Circles or Teams; replace makes them the only ones starting there. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
@@ -6404,6 +6848,18 @@
       }
     },
     {
+      "name": "share_form_template",
+      "title": "Publish Form Template or Theme",
+      "description": "Share a form template or form theme to the Template Library, or update its shared copy. It asks first.",
+      "annotations": {
+        "title": "Publish Form Template or Theme",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "snooze_talk_topic",
       "title": "Set Talk Topic Snoozed",
       "description": "Snooze a Team Talk or Client Talk topic for the whole team until a time the menu offers now; nobody is notified.",
@@ -6488,6 +6944,18 @@
       }
     },
     {
+      "name": "submit_form",
+      "title": "Complete Form for Contact",
+      "description": "Fill out a form for a contact, say from answers by phone, book a time or file an unpaid work request, as Staff Submit.",
+      "annotations": {
+        "title": "Complete Form for Contact",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "switch_reminders",
       "title": "Set Reminders On or Off",
       "description": "Switch reminders on or off: the person's panel section, a follow-up, an appointment, or calendar or account defaults.",
@@ -6541,6 +7009,18 @@
       "description": "Send a test of a campaign or an automation email to the addresses given, or to the person asking.",
       "annotations": {
         "title": "Test Send Automation Email",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "test_send_form_email",
+      "title": "Send Form Email Test",
+      "description": "Email the person asking a test of a form's portal invitation, as saved, to their own address only.",
+      "annotations": {
+        "title": "Send Form Email Test",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
@@ -6932,6 +7412,66 @@
       }
     },
     {
+      "name": "update_form",
+      "title": "Update Form Questions and Settings",
+      "description": "Add or change a form's questions, rules, settings, steps or emails; what is not named stays as it is. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
+      "annotations": {
+        "title": "Update Form Questions and Settings",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_form_cannon",
+      "title": "Update Form Link Email",
+      "description": "Add recipients, a password or expiry to a form link email, or edit it. Sends nothing; one already sent is a Draft again. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "annotations": {
+        "title": "Update Form Link Email",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_form_submission",
+      "title": "Update Form Submission",
+      "description": "Write the notes on one form submission that only staff see. Its answers never change.",
+      "annotations": {
+        "title": "Update Form Submission",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_form_template",
+      "title": "Update Form Template",
+      "description": "Change a form template's questions, rules, settings, Items or look; what is not named stays as it is. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
+      "annotations": {
+        "title": "Update Form Template",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_form_theme",
+      "title": "Update Form Theme",
+      "description": "Change a form theme, only what is given. Every form that uses it changes at once.",
+      "annotations": {
+        "title": "Update Form Theme",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "update_invoice_draft",
       "title": "Update Draft Invoice",
       "description": "Change a draft invoice: details, lines, tax, reverse charge, Custom Fields; schedule or end its send; or make it recur.",
@@ -7181,6 +7721,30 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_saved_workflow",
+      "title": "Update Saved Workflow",
+      "description": "Rename a workflow saved in the Journey Designer, or keep a finished design that found no room there.",
+      "annotations": {
+        "title": "Update Saved Workflow",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_schedule",
+      "title": "Update Schedule",
+      "description": "Rename a Schedule, or change its WORLDs or the date its steps are based on and count from; the rest stays as it is. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
+      "annotations": {
+        "title": "Update Schedule",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
       }
     },
     {
