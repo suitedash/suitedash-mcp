@@ -320,6 +320,18 @@
       }
     },
     {
+      "name": "adjust_time_off_balance",
+      "title": "Adjust Time Off Balance",
+      "description": "Correct a colleague's leave balance, or work out approved leave again after holidays or work days were edited. A correction saves what its preview showed: the preview of a correction, for the same person, leave type and days, gives the preview_key with the balance before and after, and saves nothing. The same preview_key sent again never adds a second correction.",
+      "annotations": {
+        "title": "Adjust Time Off Balance",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "answer_client_tax_alert",
       "title": "Set Client Tax Alert Answer",
       "description": "Apply the tax a client's reverse-charge alert suggests, stop the alert for the client, or turn it back on.",
@@ -340,6 +352,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "answer_time_off_requests",
+      "title": "Approve or Decline Time Off Requests",
+      "description": "Approve or decline one or several waiting time off requests with the same answer, and tell each person. Finding one request by its id reads it in full before it is answered: its note, its balance and the work due and booked during the leave.",
+      "annotations": {
+        "title": "Approve or Decline Time Off Requests",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     },
@@ -520,6 +544,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "ask_for_time_off",
+      "title": "Send Time Off Request",
+      "description": "Put in a request to take time off, such as next week or half a day, for the person asking; whoever answers is told.",
+      "annotations": {
+        "title": "Send Time Off Request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     },
@@ -797,6 +833,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "change_hr_manager",
+      "title": "Update HR Manager",
+      "description": "Make colleagues HR Manager or take it away: access to HR records and Time Off, each keeping their role.",
+      "annotations": {
+        "title": "Update HR Manager",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -2984,6 +3032,18 @@
       }
     },
     {
+      "name": "end_time_off",
+      "title": "Cancel or End Time Off",
+      "description": "Cancel or take back a time off request already sent, or end leave under way early, giving back the days not taken.",
+      "annotations": {
+        "title": "Cancel or End Time Off",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "erase_history_words",
       "title": "Delete Talk History Words",
       "description": "Erase for good the words one Talk topic History entry kept: a reply's earlier or deleted words.",
@@ -3004,6 +3064,18 @@
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "export_approved_leave",
+      "title": "Get Approved Leave File",
+      "description": "Get everyone's approved leave in a range of dates as a payroll CSV that only the person asking can open.",
+      "annotations": {
+        "title": "Get Approved Leave File",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
         "openWorldHint": false
       }
     },
@@ -3337,6 +3409,18 @@
       "description": "Find or list the merchants expenses are bought from, by words in their name or description.",
       "annotations": {
         "title": "Find Expense Merchants",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_extra_powers",
+      "title": "Find Extra Powers",
+      "description": "Find who holds HR Manager and can run payroll exports with it, Admin Manager or Super Admin, and when each was made one.",
+      "annotations": {
+        "title": "Find Extra Powers",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -3889,6 +3973,18 @@
       "description": "Find or list support tickets, snoozed ones too, by words, number, status, priority, tags, labels or who holds them.",
       "annotations": {
         "title": "Find Support Tickets",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_time_off_requests",
+      "title": "Find Time Off Requests",
+      "description": "Find time off requests waiting for an answer or answered, read one, or see who is out or off through next week.",
+      "annotations": {
+        "title": "Find Time Off Requests",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -5264,6 +5360,30 @@
       }
     },
     {
+      "name": "read_time_off",
+      "title": "Read Time Off",
+      "description": "Read vacation and sick leave balances, how many days are left, past leave, or how many days a leave would use.",
+      "annotations": {
+        "title": "Read Time Off",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_time_off_settings",
+      "title": "Read Time Off Settings",
+      "description": "Read which leave types and company holidays are set up, days a year, who has no supervisor, or whom new rules affect.",
+      "annotations": {
+        "title": "Read Time Off Settings",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_timer",
       "title": "Get Timer Details",
       "description": "Read one timer: tracked time, rate, money, what it is for, and its entries, each with worked time, pauses and amount.",
@@ -5557,6 +5677,18 @@
       "description": "Take contacts, companies or staff off a Schedule they should no longer be on: waiting steps stop, their records stay.",
       "annotations": {
         "title": "Remove People from Schedule",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "remove_leave_type",
+      "title": "Remove Leave Type",
+      "description": "Remove a leave type nobody has used for good, or retire a used one: no new requests or earning, its history kept.",
+      "annotations": {
+        "title": "Remove Leave Type",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -6656,6 +6788,18 @@
       }
     },
     {
+      "name": "set_staff_supervisors",
+      "title": "Set Staff Supervisors",
+      "description": "Set or clear the supervisor of one or several staff members, who approves their leave.",
+      "annotations": {
+        "title": "Set Staff Supervisors",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "set_start_page",
       "title": "Set Start Page",
       "description": "Make a portal page the start page of contacts, staff, Circles or Teams; replace makes them the only ones starting there. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
@@ -6953,6 +7097,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "suggest_time_off_setup",
+      "title": "Preview Time Off Setup",
+      "description": "Draft a Time Off setup from leave rules or a policy in plain words; saves nothing and uses A.I. allowance.",
+      "annotations": {
+        "title": "Preview Time Off Setup",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     },
     {
@@ -7885,6 +8041,18 @@
       "description": "Correct a timer stretch by ID, or a whole sitting's unbilled time, which can permanently delete stretches it passes.",
       "annotations": {
         "title": "Update Time Entry",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_time_off_settings",
+      "title": "Update Time Off Settings",
+      "description": "Change leave types, days a year they give everyone, work days, company holidays like December 24, or who is in or out.",
+      "annotations": {
+        "title": "Update Time Off Settings",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,

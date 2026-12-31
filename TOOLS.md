@@ -6,7 +6,7 @@ Last updated: 2026-12-31 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 660 tools: 189 read and 478 that change data.
+More than 680 tools: 194 read and 487 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -27,7 +27,8 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Courses](#courses) (2)
 - [Quizzes](#quizzes) (7)
 - [Reports](#reports) (21)
-- [Staff and teams](#staff-and-teams) (16)
+- [Staff and teams](#staff-and-teams) (19)
+- [Time Off](#time-off) (11)
 - [Skills](#skills) (2)
 - [Silos](#silos) (2)
 - [Appointments and reminders](#appointments-and-reminders) (10)
@@ -638,19 +639,38 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `activate_staff_member` | Activate Staff Member | Set an inactive colleague active so they can sign in again. Not for resending an invite. | Changes data |
 | `add_staff_to_team` | Add Staff to Team | Retiring on 2027-03-08. Add one staff member to a team by staff user ID and team ID. Members gain access to what the team can reach. | Changes data |
 | `assign_staff_training` | Assign Staff Training | Give colleagues a Portal Page as training by title; anyone who has it is skipped. Not for Courses, flows, checklists. | Changes data |
+| `change_hr_manager` | Update HR Manager | Make colleagues HR Manager or take it away: access to HR records and Time Off, each keeping their role. | Changes data |
 | `convert_staff_member` | Convert Staff Member | Move a colleague to another staff role, such as admin, as Convert To… does: any review is read first, then answered. | Changes data |
 | `create_staff_member` | Create Staff Member | Add a colleague to this account. Cannot make anyone an administrator. | Changes data |
 | `create_team` | Create Team | Create a team with a name, an optional description, color and team chat, and members by staff user ID. | Changes data |
 | `deactivate_staff_member` | Deactivate Staff Member | Remove a colleague as the staff screen's Set Inactive does: the login closes, the record stays and can be restored. | Changes data |
 | `delete_team` | Delete Team | Delete a team as the Teams list's Delete does: it leaves the list and its team chat channel is removed. | Changes data |
 | `find_colleague` | Find Staff Members | Find or list colleagues by name, email, role, job title or last visit, oldest or newest first, with their user IDs. | Read |
+| `find_extra_powers` | Find Extra Powers | Find who holds HR Manager and can run payroll exports with it, Admin Manager or Super Admin, and when each was made one. | Read |
 | `find_team` | Find Teams | Find or list teams by name, oldest or newest first, as shown in the Teams list. Results include team IDs. | Read |
 | `read_colleague` | Get Staff Member Details | Read one colleague's record (role, email, last visit, Custom Fields) as the staff roster shows them to the person. | Read |
 | `read_team` | Get Team Details | Read one team (its description and the colleagues on it) as the Teams page shows it to the person asking. | Read |
 | `remove_staff_from_team` | Remove Staff from Team | Retiring on 2027-03-08. Take one colleague off a team, by the team's and the colleague's ids. They leave its projects and chat. | Changes data |
 | `resend_staff_invitation` | Resend Staff Invitation | Email a colleague with no password yet their staff invitation again; its old link stops working. Not for setting active. | Changes data |
+| `set_staff_supervisors` | Set Staff Supervisors | Set or clear the supervisor of one or several staff members, who approves their leave. | Changes data |
 | `update_staff_member` | Update Staff Member | Change a colleague's details, their Custom Fields included. Only the fields you name; the role is not one. | Changes data |
 | `update_team` | Update Team | Change a team's name or description, or add staff to it and take members off it. | Changes data |
+
+## Time Off
+
+| Name | Title | What it does | Kind |
+|---|---|---|---|
+| `adjust_time_off_balance` | Adjust Time Off Balance | Correct a colleague's leave balance, or work out approved leave again after holidays or work days were edited. A correction saves what its preview showed: the preview of a correction, for the same person, leave type and days, gives the preview_key with the balance before and after, and saves nothing. The same preview_key sent again never adds a second correction. | Changes data |
+| `answer_time_off_requests` | Approve or Decline Time Off Requests | Approve or decline one or several waiting time off requests with the same answer, and tell each person. Finding one request by its id reads it in full before it is answered: its note, its balance and the work due and booked during the leave. | Changes data |
+| `ask_for_time_off` | Send Time Off Request | Put in a request to take time off, such as next week or half a day, for the person asking; whoever answers is told. | Changes data |
+| `end_time_off` | Cancel or End Time Off | Cancel or take back a time off request already sent, or end leave under way early, giving back the days not taken. | Changes data |
+| `export_approved_leave` | Get Approved Leave File | Get everyone's approved leave in a range of dates as a payroll CSV that only the person asking can open. | Read |
+| `find_time_off_requests` | Find Time Off Requests | Find time off requests waiting for an answer or answered, read one, or see who is out or off through next week. | Read |
+| `read_time_off` | Read Time Off | Read vacation and sick leave balances, how many days are left, past leave, or how many days a leave would use. | Read |
+| `read_time_off_settings` | Read Time Off Settings | Read which leave types and company holidays are set up, days a year, who has no supervisor, or whom new rules affect. | Read |
+| `remove_leave_type` | Remove Leave Type | Remove a leave type nobody has used for good, or retire a used one: no new requests or earning, its history kept. | Changes data |
+| `suggest_time_off_setup` | Preview Time Off Setup | Draft a Time Off setup from leave rules or a policy in plain words; saves nothing and uses A.I. allowance. | Changes data |
+| `update_time_off_settings` | Update Time Off Settings | Change leave types, days a year they give everyone, work days, company holidays like December 24, or who is in or out. | Changes data |
 
 ## Skills
 
