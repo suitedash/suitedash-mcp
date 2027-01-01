@@ -1,6 +1,6 @@
 {
   "comment": "Groups tools into areas for TOOLS.md. names pins one tool to an area; otherwise the first entry in areas whose pattern matches the tool name wins, so that list is in matching order. A tool nothing matches goes under Other. display is the order the areas appear in TOOLS.md.",
-  "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Accounting", "Expenses", "Documents and signatures", "Support", "Marketing", "Forms", "Checklists and flows", "Courses", "Quizzes", "Reports", "Staff and teams", "Skills", "Silos", "Appointments and reminders", "Messaging", "Branding", "Portal pages and dashboards", "Websites", "Knowledge base", "Custom fields", "Reputation", "Talk", "Community", "Watches", "Account settings"],
+  "display": ["CRM", "Deals", "Projects and tasks", "Time tracking", "Invoicing and payments", "Accounting", "Expenses", "Documents and signatures", "Support", "Marketing", "Forms", "Checklists and flows", "Courses", "Quizzes", "Reports", "Staff and teams", "Time Off", "Skills", "Silos", "Appointments and reminders", "Messaging", "Branding", "Portal pages and dashboards", "Websites", "Knowledge base", "Custom fields", "Reputation", "Talk", "Community", "Watches", "Account settings"],
   "names": {
     "claim_web_address": "Account settings",
     "read_live_support_sessions": "Account settings",
@@ -67,7 +67,9 @@
     "check_client_vat_number": "CRM",
     "answer_client_tax_alert": "CRM",
     "update_document_tax_details": "Invoicing and payments",
-    "create_tag": "Account settings"
+    "create_tag": "Account settings",
+    "find_extra_powers": "Staff and teams",
+    "change_hr_manager": "Staff and teams"
   },
   "areas": [
     { "area": "Reports", "patterns": ["^run_.*_report$", "saved_report", "^(export|schedule)_report$"] },
@@ -84,6 +86,7 @@
     { "area": "Custom fields", "patterns": ["custom_field"] },
     { "area": "Deals", "patterns": ["deal", "pipeline"] },
     { "area": "Projects and tasks", "patterns": ["work_request", "project", "task"] },
+    { "area": "Time Off", "patterns": ["time_off", "leave_type", "approved_leave"] },
     { "area": "Time tracking", "patterns": ["timer", "time_entry", "timesheet", "^log_time$"] },
     { "area": "Expenses", "patterns": ["expense"] },
     { "area": "Accounting", "patterns": ["accounting"] },

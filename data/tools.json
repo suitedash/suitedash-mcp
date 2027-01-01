@@ -320,6 +320,18 @@
       }
     },
     {
+      "name": "adjust_time_off_balance",
+      "title": "Adjust Time Off Balance",
+      "description": "Correct a colleague's leave balance, or work out approved leave again after holidays or work days were edited. A correction saves what its preview showed: the preview of a correction, for the same person, leave type and days, gives the preview_key with the balance before and after, and saves nothing. The same preview_key sent again never adds a second correction.",
+      "annotations": {
+        "title": "Adjust Time Off Balance",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "answer_client_tax_alert",
       "title": "Set Client Tax Alert Answer",
       "description": "Apply the tax a client's reverse-charge alert suggests, stop the alert for the client, or turn it back on.",
@@ -340,6 +352,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "answer_time_off_requests",
+      "title": "Approve or Decline Time Off Requests",
+      "description": "Approve or decline one or several waiting time off requests with the same answer, and tell each person. Finding one request by its id reads it in full before it is answered: its note, its balance and the work due and booked during the leave.",
+      "annotations": {
+        "title": "Approve or Decline Time Off Requests",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     },
@@ -520,6 +544,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "ask_for_time_off",
+      "title": "Send Time Off Request",
+      "description": "Put in a request to take time off, such as next week or half a day, for the person asking; whoever answers is told.",
+      "annotations": {
+        "title": "Send Time Off Request",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
         "openWorldHint": true
       }
     },
@@ -797,6 +833,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "change_hr_manager",
+      "title": "Update HR Manager",
+      "description": "Make colleagues HR Manager or take it away: access to HR records and Time Off, each keeping their role.",
+      "annotations": {
+        "title": "Update HR Manager",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -2984,6 +3032,18 @@
       }
     },
     {
+      "name": "end_time_off",
+      "title": "Cancel or End Time Off",
+      "description": "Cancel or take back a time off request already sent, or end leave under way early, giving back the days not taken.",
+      "annotations": {
+        "title": "Cancel or End Time Off",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "erase_history_words",
       "title": "Delete Talk History Words",
       "description": "Erase for good the words one Talk topic History entry kept: a reply's earlier or deleted words.",
@@ -3004,6 +3064,18 @@
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "export_approved_leave",
+      "title": "Get Approved Leave File",
+      "description": "Get everyone's approved leave in a range of dates as a payroll CSV that only the person asking can open.",
+      "annotations": {
+        "title": "Get Approved Leave File",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
         "openWorldHint": false
       }
     },
@@ -3058,7 +3130,7 @@
     {
       "name": "find_accounting_invoices",
       "title": "Find Invoices in Accounting",
-      "description": "List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed.",
+      "description": "List invoices as Xero holds them, paid, unpaid or due, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed.",
       "annotations": {
         "title": "Find Invoices in Accounting",
         "readOnlyHint": true,
@@ -3344,6 +3416,18 @@
       }
     },
     {
+      "name": "find_extra_powers",
+      "title": "Find Extra Powers",
+      "description": "Find who holds HR Manager and can run payroll exports with it, Admin Manager or Super Admin, and when each was made one.",
+      "annotations": {
+        "title": "Find Extra Powers",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_flow",
       "title": "Find FLOWs",
       "description": "Find or list onboarding flows by title, with each one's type and audience, as the Flows list shows them.",
@@ -3454,7 +3538,7 @@
     {
       "name": "find_invoice_generators",
       "title": "Find On-Demand Invoice Generators",
-      "description": "Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Find or list On-Demand Invoice Generators by title, or read one by id: lines with Xero Sales Accounts, billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Find On-Demand Invoice Generators",
         "readOnlyHint": true,
@@ -3889,6 +3973,18 @@
       "description": "Find or list support tickets, snoozed ones too, by words, number, status, priority, tags, labels or who holds them.",
       "annotations": {
         "title": "Find Support Tickets",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "find_time_off_requests",
+      "title": "Find Time Off Requests",
+      "description": "Find time off requests waiting for an answer or answered, read one, or see who is out or off through next week.",
+      "annotations": {
+        "title": "Find Time Off Requests",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -4798,7 +4894,7 @@
     {
       "name": "read_estimate",
       "title": "Get Estimate Details",
-      "description": "Read one estimate: lines, totals, paid, balance due, notes, Custom Fields, and the tax and legal details it prints. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read an estimate: lines, Xero Sales Accounts, total, paid, balance due, notes, Custom Fields, printed tax/legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Estimate Details",
         "readOnlyHint": true,
@@ -4810,7 +4906,7 @@
     {
       "name": "read_estimate_generator",
       "title": "Read On-Demand Estimate Generator",
-      "description": "Read an On-Demand Estimate Generator by id with its lines, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read an On-Demand Estimate Generator by id: lines with Xero Sales Accounts, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Read On-Demand Estimate Generator",
         "readOnlyHint": true,
@@ -4906,7 +5002,7 @@
     {
       "name": "read_invoice",
       "title": "Get Invoice Details",
-      "description": "Read one invoice: lines, totals, balance due, notes, Custom Fields, payment log, reverse charge, tax and legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read an invoice: lines, Xero Sales Accounts, total, balance, notes, tax, legal, payments, reverse charge, Custom Fields. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Invoice Details",
         "readOnlyHint": true,
@@ -4930,7 +5026,7 @@
     {
       "name": "read_item",
       "title": "Get Item Details",
-      "description": "Read one catalog item, expense item or tax (by kind): price, rate, discount, quantity, a tax's printed wording and more. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings.",
+      "description": "Read a catalog/expense item or tax (by kind): price, rate, quantity, discount, Xero Sales Account, printed tax wording. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings.",
       "annotations": {
         "title": "Get Item Details",
         "readOnlyHint": true,
@@ -5110,7 +5206,7 @@
     {
       "name": "read_recurring_generator",
       "title": "Get Recurring Invoice Generator",
-      "description": "Read one Recurring or Accumulating Invoice Generator: schedule, next billing date, clients, lines, totals and AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
+      "description": "Read a Recurring or Accumulating Invoice Generator: next billing date, clients, lines with Xero Sales Accounts, AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero).",
       "annotations": {
         "title": "Get Recurring Invoice Generator",
         "readOnlyHint": true,
@@ -5257,6 +5353,30 @@
       "description": "Read one support conversation: who holds it, who it is for, and the whole thread of what was said, staff-only notes too.",
       "annotations": {
         "title": "Get Support Ticket Details",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_time_off",
+      "title": "Read Time Off",
+      "description": "Read vacation and sick leave balances, how many days are left, past leave, or how many days a leave would use.",
+      "annotations": {
+        "title": "Read Time Off",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "read_time_off_settings",
+      "title": "Read Time Off Settings",
+      "description": "Read which leave types and company holidays are set up, days a year, who has no supervisor, or whom new rules affect.",
+      "annotations": {
+        "title": "Read Time Off Settings",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -5557,6 +5677,18 @@
       "description": "Take contacts, companies or staff off a Schedule they should no longer be on: waiting steps stop, their records stay.",
       "annotations": {
         "title": "Remove People from Schedule",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "remove_leave_type",
+      "title": "Remove Leave Type",
+      "description": "Remove a leave type nobody has used for good, or retire a used one: no new requests or earning, its history kept.",
+      "annotations": {
+        "title": "Remove Leave Type",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
@@ -6656,6 +6788,18 @@
       }
     },
     {
+      "name": "set_staff_supervisors",
+      "title": "Set Staff Supervisors",
+      "description": "Set or clear the supervisor of one or several staff members, who approves their leave.",
+      "annotations": {
+        "title": "Set Staff Supervisors",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "set_start_page",
       "title": "Set Start Page",
       "description": "Make a portal page the start page of contacts, staff, Circles or Teams; replace makes them the only ones starting there. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
@@ -6953,6 +7097,18 @@
         "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "suggest_time_off_setup",
+      "title": "Preview Time Off Setup",
+      "description": "Draft a Time Off setup from leave rules or a policy in plain words; saves nothing and uses A.I. allowance.",
+      "annotations": {
+        "title": "Preview Time Off Setup",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
       }
     },
     {
@@ -7474,7 +7630,7 @@
     {
       "name": "update_invoice_draft",
       "title": "Update Draft Invoice",
-      "description": "Change a draft invoice: details, lines, tax, reverse charge, Custom Fields; schedule or end its send; or make it recur.",
+      "description": "Edit a draft's details, lines, sales accounts, tax, reverse charge, Custom Fields; schedule/end its send; make it recur.",
       "annotations": {
         "title": "Update Draft Invoice",
         "readOnlyHint": false,
@@ -7486,7 +7642,7 @@
     {
       "name": "update_invoice_generator",
       "title": "Update On-Demand Invoice Generator",
-      "description": "Change an On-Demand Invoice Generator as its edit form saves it. It issues, emails and charges nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
+      "description": "Change an On-Demand Invoice Generator, sales accounts of its lines included. It issues, emails and charges nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible.",
       "annotations": {
         "title": "Update On-Demand Invoice Generator",
         "readOnlyHint": false,
@@ -7885,6 +8041,18 @@
       "description": "Correct a timer stretch by ID, or a whole sitting's unbilled time, which can permanently delete stretches it passes.",
       "annotations": {
         "title": "Update Time Entry",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "update_time_off_settings",
+      "title": "Update Time Off Settings",
+      "description": "Change leave types, days a year they give everyone, work days, company holidays like December 24, or who is in or out.",
+      "annotations": {
+        "title": "Update Time Off Settings",
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,

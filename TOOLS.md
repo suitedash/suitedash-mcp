@@ -6,7 +6,7 @@ Last updated: 2026-12-31 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 660 tools: 189 read and 478 that change data.
+More than 680 tools: 194 read and 487 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -27,7 +27,8 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Courses](#courses) (2)
 - [Quizzes](#quizzes) (7)
 - [Reports](#reports) (21)
-- [Staff and teams](#staff-and-teams) (16)
+- [Staff and teams](#staff-and-teams) (19)
+- [Time Off](#time-off) (11)
 - [Skills](#skills) (2)
 - [Silos](#silos) (2)
 - [Appointments and reminders](#appointments-and-reminders) (10)
@@ -281,7 +282,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `find_estimate` | Find Estimates | Find or list estimates by title, number, client, status, valid-until date, total or viewed date, oldest or newest first. | Read |
 | `find_estimate_generator` | Find On-Demand Estimate Generators | Find or list On-Demand Estimate Generators by title, each with its grand total. | Read |
 | `find_invoice` | Find Invoices | Find or list visible invoices by title, number, client, status or schedule, oldest or newest first. Results include IDs. | Read |
-| `find_invoice_generators` | Find On-Demand Invoice Generators | Find or list On-Demand Invoice Generators by title, or read one by id with its lines and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `find_invoice_generators` | Find On-Demand Invoice Generators | Find or list On-Demand Invoice Generators by title, or read one by id: lines with Xero Sales Accounts, billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
 | `find_item` | Find Items | Find or list items, expense items or taxes (by kind), by name, oldest or newest first, as their lists offer them. | Read |
 | `find_payment` | Find Payments | Find or list payments received on invoices and subscriptions by payer, method, day, transaction id or when recorded. | Read |
 | `find_payment_types` | Find Payment Types | Find or list the payment types an invoice payment can be recorded under, by words in their name. | Read |
@@ -298,16 +299,16 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `mark_estimate_unseen` | Set Estimate as Unseen | Mark one or more estimates unseen at any status, so each reads as not yet viewed by its client; emails no one. | Changes data |
 | `reactivate_sales_room` | Activate Revoked Sales Room | Reactivate a revoked Sales Room so the prospect's same link works again. | Changes data |
 | `read_client_balance` | Get Client Balances | See what a client holds on account and its history: credit, prepaid hours, sessions left. Give the client's name or id. | Read |
-| `read_estimate` | Get Estimate Details | Read one estimate: lines, totals, paid, balance due, notes, Custom Fields, and the tax and legal details it prints. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
-| `read_estimate_generator` | Read On-Demand Estimate Generator | Read an On-Demand Estimate Generator by id with its lines, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
-| `read_invoice` | Get Invoice Details | Read one invoice: lines, totals, balance due, notes, Custom Fields, payment log, reverse charge, tax and legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `read_estimate` | Get Estimate Details | Read an estimate: lines, Xero Sales Accounts, total, paid, balance due, notes, Custom Fields, printed tax/legal details. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `read_estimate_generator` | Read On-Demand Estimate Generator | Read an On-Demand Estimate Generator by id: lines with Xero Sales Accounts, totals and billing settings. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `read_invoice` | Get Invoice Details | Read an invoice: lines, Xero Sales Accounts, total, balance, notes, tax, legal, payments, reverse charge, Custom Fields. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
 | `read_invoice_settings` | Read Invoice Settings | Read Invoice Settings: alerts asking about reverse charge, currency, next number, tax, reminders, late fees, terms. | Read |
-| `read_item` | Get Item Details | Read one catalog item, expense item or tax (by kind): price, rate, discount, quantity, a tax's printed wording and more. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings. | Read |
+| `read_item` | Get Item Details | Read a catalog/expense item or tax (by kind): price, rate, quantity, discount, Xero Sales Account, printed tax wording. While Xero Sync is connected, an Item's sales_account is the Xero Sales Account its sales are recorded in, given only to staff who may edit Items; its source is saved_item (the Item's own) or sync_settings. | Read |
 | `read_payment` | Get Payment Details | Read one payment: its amount, method, day, status, payer, the invoice it paid and its transaction id. | Read |
 | `read_proposal` | Get Proposal Details | Read one proposal (status, value, valid until, recipients, pages, reminders) when the person sees it on the list. | Read |
 | `read_proposal_content` | Get Content Library Page Details | Read one Content Library page of the proposals: its title, description and whole content. | Read |
 | `read_proposal_template` | Get Proposal Template | Read one proposal template: its title, status, dates and its pages, each with its id, title and content. | Read |
-| `read_recurring_generator` | Get Recurring Invoice Generator | Read one Recurring or Accumulating Invoice Generator: schedule, next billing date, clients, lines, totals and AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
+| `read_recurring_generator` | Get Recurring Invoice Generator | Read a Recurring or Accumulating Invoice Generator: next billing date, clients, lines with Xero Sales Accounts, AutoPay. While Xero Sync is connected, a line's sales_account is the Xero Sales Account it is recorded in, given only to staff who may edit the document; its source is line (chosen on that line), saved_item, sync_settings or xero (as recorded in Xero). | Read |
 | `read_sales_room` | Get Sales Room Details | Read one Sales Room: its prospect, design, active or revoked status, private link, when they last opened it. | Read |
 | `read_subscription` | Get Subscription Details | Read one client's subscription: what it bills, how often, next bill date, status, tax, discount and its payment log. | Read |
 | `read_subscription_log` | Read Subscription Payment Log | Retiring on 2027-03-08. Read why a subscription's payment failed: its payment attempts and the payment error its log window shows. | Read |
@@ -332,8 +333,8 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `update_document_tax_details` | Update Document Tax Details | Change or put back a legal detail, the client VAT number or the supply date that one invoice or estimate prints. | Changes data |
 | `update_estimate` | Update Draft Estimate | Change a draft estimate's title, due date, client Note, lines, discount, taxes, currency, terms or Custom Fields. | Changes data |
 | `update_estimate_generator` | Update On-Demand Estimate Generator | Change an On-Demand Estimate Generator as its editor saves it. It emails nobody. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. | Changes data |
-| `update_invoice_draft` | Update Draft Invoice | Change a draft invoice: details, lines, tax, reverse charge, Custom Fields; schedule or end its send; or make it recur. | Changes data |
-| `update_invoice_generator` | Update On-Demand Invoice Generator | Change an On-Demand Invoice Generator as its edit form saves it. It issues, emails and charges nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. | Changes data |
+| `update_invoice_draft` | Update Draft Invoice | Edit a draft's details, lines, sales accounts, tax, reverse charge, Custom Fields; schedule/end its send; make it recur. | Changes data |
+| `update_invoice_generator` | Update On-Demand Invoice Generator | Change an On-Demand Invoice Generator, sales accounts of its lines included. It issues, emails and charges nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. | Changes data |
 | `update_invoice_settings` | Update Invoice Settings | Change Invoice Settings: currency, numbering, tax, reminders, late fees, terms, notifications and discounts. | Changes data |
 | `update_item` | Update Item | Change an item, expense item or tax (by kind): fields, price, rate, discount; only what you name. Invoiced prices stay. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images. | Changes data |
 | `update_proposal` | Update Draft Proposal | Change a draft proposal's title, valid-until date, recipients, value or reminder emails, as its editor does. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
@@ -356,7 +357,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `change_client_accounting_link` | Link Record to Xero Contact | Link a contact or company record to its Xero contact, change or remove that link, or take over a merged record's link. | Changes data |
 | `connect_accounting` | Get Xero Connect Link | Connect Xero: the person's own link to finish it in their browser, or the organization it is already connected to. | Read |
 | `disconnect_accounting` | Remove Xero Connection | Disconnect Xero as its card does: sending stops, nothing is deleted, and every link to Xero is kept. | Changes data |
-| `find_accounting_invoices` | Find Invoices in Accounting | List invoices as Xero holds them, paid or unpaid, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed. | Read |
+| `find_accounting_invoices` | Find Invoices in Accounting | List invoices as Xero holds them, paid, unpaid or due, oldest unpaid first with totals, for clients the person may see. Each due_ and viewed_ date: A date as YYYY-MM-DD, such as 2027-01-31, or the way this account writes dates; otherwise a month written in words is not read. One that cannot be read is refused rather than guessed. | Read |
 | `give_accounting_next_number` | Set Next Invoice Number | Give It the Next Number on an invoice in Xero Sync Errors: renumber it, email nobody, send it to Xero again. | Changes data |
 | `read_accounting_report` | Read Accounting Report | Xero's own profit and loss for a range, balance sheet at a day, or bank transactions in a range; never payroll. | Read |
 | `read_client_accounting_contact` | Read Xero Contact Link | Check whether a contact or company record is linked to Xero, and to which Xero contact; search Xero's active contacts. | Read |
@@ -638,19 +639,38 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `activate_staff_member` | Activate Staff Member | Set an inactive colleague active so they can sign in again. Not for resending an invite. | Changes data |
 | `add_staff_to_team` | Add Staff to Team | Retiring on 2027-03-08. Add one staff member to a team by staff user ID and team ID. Members gain access to what the team can reach. | Changes data |
 | `assign_staff_training` | Assign Staff Training | Give colleagues a Portal Page as training by title; anyone who has it is skipped. Not for Courses, flows, checklists. | Changes data |
+| `change_hr_manager` | Update HR Manager | Make colleagues HR Manager or take it away: access to HR records and Time Off, each keeping their role. | Changes data |
 | `convert_staff_member` | Convert Staff Member | Move a colleague to another staff role, such as admin, as Convert To… does: any review is read first, then answered. | Changes data |
 | `create_staff_member` | Create Staff Member | Add a colleague to this account. Cannot make anyone an administrator. | Changes data |
 | `create_team` | Create Team | Create a team with a name, an optional description, color and team chat, and members by staff user ID. | Changes data |
 | `deactivate_staff_member` | Deactivate Staff Member | Remove a colleague as the staff screen's Set Inactive does: the login closes, the record stays and can be restored. | Changes data |
 | `delete_team` | Delete Team | Delete a team as the Teams list's Delete does: it leaves the list and its team chat channel is removed. | Changes data |
 | `find_colleague` | Find Staff Members | Find or list colleagues by name, email, role, job title or last visit, oldest or newest first, with their user IDs. | Read |
+| `find_extra_powers` | Find Extra Powers | Find who holds HR Manager and can run payroll exports with it, Admin Manager or Super Admin, and when each was made one. | Read |
 | `find_team` | Find Teams | Find or list teams by name, oldest or newest first, as shown in the Teams list. Results include team IDs. | Read |
 | `read_colleague` | Get Staff Member Details | Read one colleague's record (role, email, last visit, Custom Fields) as the staff roster shows them to the person. | Read |
 | `read_team` | Get Team Details | Read one team (its description and the colleagues on it) as the Teams page shows it to the person asking. | Read |
 | `remove_staff_from_team` | Remove Staff from Team | Retiring on 2027-03-08. Take one colleague off a team, by the team's and the colleague's ids. They leave its projects and chat. | Changes data |
 | `resend_staff_invitation` | Resend Staff Invitation | Email a colleague with no password yet their staff invitation again; its old link stops working. Not for setting active. | Changes data |
+| `set_staff_supervisors` | Set Staff Supervisors | Set or clear the supervisor of one or several staff members, who approves their leave. | Changes data |
 | `update_staff_member` | Update Staff Member | Change a colleague's details, their Custom Fields included. Only the fields you name; the role is not one. | Changes data |
 | `update_team` | Update Team | Change a team's name or description, or add staff to it and take members off it. | Changes data |
+
+## Time Off
+
+| Name | Title | What it does | Kind |
+|---|---|---|---|
+| `adjust_time_off_balance` | Adjust Time Off Balance | Correct a colleague's leave balance, or work out approved leave again after holidays or work days were edited. A correction saves what its preview showed: the preview of a correction, for the same person, leave type and days, gives the preview_key with the balance before and after, and saves nothing. The same preview_key sent again never adds a second correction. | Changes data |
+| `answer_time_off_requests` | Approve or Decline Time Off Requests | Approve or decline one or several waiting time off requests with the same answer, and tell each person. Finding one request by its id reads it in full before it is answered: its note, its balance and the work due and booked during the leave. | Changes data |
+| `ask_for_time_off` | Send Time Off Request | Put in a request to take time off, such as next week or half a day, for the person asking; whoever answers is told. | Changes data |
+| `end_time_off` | Cancel or End Time Off | Cancel or take back a time off request already sent, or end leave under way early, giving back the days not taken. | Changes data |
+| `export_approved_leave` | Get Approved Leave File | Get everyone's approved leave in a range of dates as a payroll CSV that only the person asking can open. | Read |
+| `find_time_off_requests` | Find Time Off Requests | Find time off requests waiting for an answer or answered, read one, or see who is out or off through next week. | Read |
+| `read_time_off` | Read Time Off | Read vacation and sick leave balances, how many days are left, past leave, or how many days a leave would use. | Read |
+| `read_time_off_settings` | Read Time Off Settings | Read which leave types and company holidays are set up, days a year, who has no supervisor, or whom new rules affect. | Read |
+| `remove_leave_type` | Remove Leave Type | Remove a leave type nobody has used for good, or retire a used one: no new requests or earning, its history kept. | Changes data |
+| `suggest_time_off_setup` | Preview Time Off Setup | Draft a Time Off setup from leave rules or a policy in plain words; saves nothing and uses A.I. allowance. | Changes data |
+| `update_time_off_settings` | Update Time Off Settings | Change leave types, days a year they give everyone, work days, company holidays like December 24, or who is in or out. | Changes data |
 
 ## Skills
 
