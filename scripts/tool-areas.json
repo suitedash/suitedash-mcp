@@ -14,6 +14,8 @@
     "change_auto_template": "Checklists and flows",
     "reuse_automation_set": "Checklists and flows",
     "link_text_number_to_contact": "Messaging",
+    "snooze_conversation": "Messaging",
+    "wake_conversation": "Messaging",
     "remove_branding_template": "Branding",
     "save_report": "Reports",
     "run_report": "Reports",
