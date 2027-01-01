@@ -2,7 +2,7 @@
 
 This list is generated from the live SuiteDash MCP server's tool definitions. Nobody edits it by hand.
 
-Last updated: 2026-12-31 (UTC).
+Last updated: 2027-01-01 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 

@@ -14,7 +14,7 @@
       "annotations": {
         "title": "Convert Businesses to Leads",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -110,7 +110,7 @@
       "annotations": {
         "title": "Add Company Tag",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -122,7 +122,7 @@
       "annotations": {
         "title": "Add Contact Tag",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -146,7 +146,7 @@
       "annotations": {
         "title": "Add Deal Note",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -218,7 +218,7 @@
       "annotations": {
         "title": "Add Client Talk Note",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -242,7 +242,7 @@
       "annotations": {
         "title": "Add Support Ticket Note",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -254,7 +254,7 @@
       "annotations": {
         "title": "Add Time Entry",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -326,7 +326,7 @@
       "annotations": {
         "title": "Adjust Time Off Balance",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -362,7 +362,7 @@
       "annotations": {
         "title": "Approve or Decline Time Off Requests",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -554,7 +554,7 @@
       "annotations": {
         "title": "Send Time Off Request",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -614,7 +614,7 @@
       "annotations": {
         "title": "Assign Talk Topics",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -626,7 +626,7 @@
       "annotations": {
         "title": "Assign Support Ticket",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -746,7 +746,7 @@
       "annotations": {
         "title": "Cancel Ticket Customer Change",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -878,7 +878,7 @@
       "annotations": {
         "title": "Update Target Audience Icon",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -914,7 +914,7 @@
       "annotations": {
         "title": "Run VAT Number Check",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -926,7 +926,7 @@
       "annotations": {
         "title": "Claim Contact",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -1118,7 +1118,7 @@
       "annotations": {
         "title": "Create Audience",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1154,7 +1154,7 @@
       "annotations": {
         "title": "Create Campaign",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1166,7 +1166,7 @@
       "annotations": {
         "title": "Create Category",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1238,7 +1238,7 @@
       "annotations": {
         "title": "Create Custom Field",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1250,7 +1250,7 @@
       "annotations": {
         "title": "Create Custom Field Category",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1382,7 +1382,7 @@
       "annotations": {
         "title": "Create Recurring Expense",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1394,7 +1394,7 @@
       "annotations": {
         "title": "Create Expense Merchant",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1442,7 +1442,7 @@
       "annotations": {
         "title": "Create Folder Generator",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1586,7 +1586,7 @@
       "annotations": {
         "title": "Create Knowledge Base",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1670,7 +1670,7 @@
       "annotations": {
         "title": "Create Payment Type",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1694,7 +1694,7 @@
       "annotations": {
         "title": "Create Portal Bank Class",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1838,7 +1838,7 @@
       "annotations": {
         "title": "Create Sales Room Generator",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -1898,7 +1898,7 @@
       "annotations": {
         "title": "Create Tag",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -2810,7 +2810,7 @@
       "annotations": {
         "title": "Start Workflow Design",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -2882,7 +2882,7 @@
       "annotations": {
         "title": "Duplicate Dashboard",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -2990,7 +2990,7 @@
       "annotations": {
         "title": "Duplicate Proposal Generator",
         "readOnlyHint": false,
-        "destructiveHint": false,
+        "destructiveHint": true,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -3014,7 +3014,7 @@
       "annotations": {
         "title": "Update Client Talk Note",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -3026,7 +3026,7 @@
       "annotations": {
         "title": "Update Talk Reply",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -4058,7 +4058,7 @@
       "annotations": {
         "title": "Complete Timer",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -4070,7 +4070,7 @@
       "annotations": {
         "title": "Set Talk Topics Followed",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -4214,7 +4214,7 @@
       "annotations": {
         "title": "Link Invoice to Client Talk",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -4250,7 +4250,7 @@
       "annotations": {
         "title": "Link Text Number to Contact",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -4298,7 +4298,7 @@
       "annotations": {
         "title": "Log Time",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -4334,7 +4334,7 @@
       "annotations": {
         "title": "Set Deal Activity as Read",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -4358,7 +4358,7 @@
       "annotations": {
         "title": "Set Talk Topic as Read",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -4430,7 +4430,7 @@
       "annotations": {
         "title": "Move Subtask",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -4454,7 +4454,7 @@
       "annotations": {
         "title": "Reorder Featured Articles",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -4466,7 +4466,7 @@
       "annotations": {
         "title": "Reorder Articles in Category",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -4478,7 +4478,7 @@
       "annotations": {
         "title": "Pause Timer",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -4490,7 +4490,7 @@
       "annotations": {
         "title": "Set Talk Topics Pinned",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -5474,7 +5474,7 @@
       "annotations": {
         "title": "Record Talk Decision",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -5510,7 +5510,7 @@
       "annotations": {
         "title": "Set Found Businesses Rejected",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -5606,7 +5606,7 @@
       "annotations": {
         "title": "Remove Company Tag",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -5630,7 +5630,7 @@
       "annotations": {
         "title": "Remove Contact Tag",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -5786,7 +5786,7 @@
       "annotations": {
         "title": "Update Signing Identity",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -5798,7 +5798,7 @@
       "annotations": {
         "title": "Update Talk Topic Title",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -5822,7 +5822,7 @@
       "annotations": {
         "title": "Reorder Menu Items",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -5834,7 +5834,7 @@
       "annotations": {
         "title": "Reorder Portal Pages",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -5846,7 +5846,7 @@
       "annotations": {
         "title": "Move Review Sites",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -5894,7 +5894,7 @@
       "annotations": {
         "title": "Move Timer to Other Work",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6014,7 +6014,7 @@
       "annotations": {
         "title": "Restore Archived Estimate",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6050,7 +6050,7 @@
       "annotations": {
         "title": "Restore Archived Project",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -6074,7 +6074,7 @@
       "annotations": {
         "title": "Restore Deleted Time Entry",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6086,7 +6086,7 @@
       "annotations": {
         "title": "Restore Deleted Timer",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6098,7 +6098,7 @@
       "annotations": {
         "title": "Restore Archived Work Request",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6122,7 +6122,7 @@
       "annotations": {
         "title": "Resume Timer",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6194,7 +6194,7 @@
       "annotations": {
         "title": "Update Talk Decision",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6434,7 +6434,7 @@
       "annotations": {
         "title": "Create Report",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -6446,7 +6446,7 @@
       "annotations": {
         "title": "Create Target Audience",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -6602,7 +6602,7 @@
       "annotations": {
         "title": "Send Test Review Request",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -6674,7 +6674,7 @@
       "annotations": {
         "title": "Set Contact Salespeople",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -6698,7 +6698,7 @@
       "annotations": {
         "title": "Set Default Pipeline",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6722,7 +6722,7 @@
       "annotations": {
         "title": "Set Invoice Late Fee Exemption",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6818,7 +6818,7 @@
       "annotations": {
         "title": "Set Talk Decision Agreement",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6830,7 +6830,7 @@
       "annotations": {
         "title": "Set Talk Topic Status",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6842,7 +6842,7 @@
       "annotations": {
         "title": "Set Talk Topic Type",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -6926,7 +6926,7 @@
       "annotations": {
         "title": "Set Support Ticket Priority",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7010,7 +7010,7 @@
       "annotations": {
         "title": "Set Talk Topic Snoozed",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7022,7 +7022,7 @@
       "annotations": {
         "title": "Start Deals Export",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -7046,7 +7046,7 @@
       "annotations": {
         "title": "Start Target Audience Search",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -7058,7 +7058,7 @@
       "annotations": {
         "title": "Start Ticket Customer Change",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7070,7 +7070,7 @@
       "annotations": {
         "title": "Start Timer",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -7106,7 +7106,7 @@
       "annotations": {
         "title": "Preview Time Off Setup",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
@@ -7142,7 +7142,7 @@
       "annotations": {
         "title": "Tag Talk Topics",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7154,7 +7154,7 @@
       "annotations": {
         "title": "Tag Support Ticket",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7178,7 +7178,7 @@
       "annotations": {
         "title": "Send Form Email Test",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -7226,7 +7226,7 @@
       "annotations": {
         "title": "Undo Found Business Rejection",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7286,7 +7286,7 @@
       "annotations": {
         "title": "Unlink Task Start Date",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -7298,7 +7298,7 @@
       "annotations": {
         "title": "Unlink Talk Topic Record",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7442,7 +7442,7 @@
       "annotations": {
         "title": "Update Draft Document",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7454,7 +7454,7 @@
       "annotations": {
         "title": "Update Document Tax Details",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7550,7 +7550,7 @@
       "annotations": {
         "title": "Update Expense Merchant",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7862,7 +7862,7 @@
       "annotations": {
         "title": "Update Sales Room Generator",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7874,7 +7874,7 @@
       "annotations": {
         "title": "Update Saved Report",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7886,7 +7886,7 @@
       "annotations": {
         "title": "Update Saved Workflow",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7958,7 +7958,7 @@
       "annotations": {
         "title": "Update Talk Topic",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -7970,7 +7970,7 @@
       "annotations": {
         "title": "Update Talk Topics",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -7994,7 +7994,7 @@
       "annotations": {
         "title": "Update Task Comment",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": true
       }
@@ -8066,7 +8066,7 @@
       "annotations": {
         "title": "Update Timer",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -8102,7 +8102,7 @@
       "annotations": {
         "title": "Update Work Request",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
       }
@@ -8150,7 +8150,7 @@
       "annotations": {
         "title": "Reopen Snoozed Talk Topic",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": false
       }
@@ -8162,7 +8162,7 @@
       "annotations": {
         "title": "Create Wider Target Audience",
         "readOnlyHint": false,
-        "destructiveHint": true,
+        "destructiveHint": false,
         "idempotentHint": false,
         "openWorldHint": false
       }
