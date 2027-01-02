@@ -2,11 +2,11 @@
 
 This list is generated from the live SuiteDash MCP server's tool definitions. Nobody edits it by hand.
 
-Last updated: 2027-01-01 (UTC).
+Last updated: 2027-01-02 (UTC).
 
 The server's own `tools/list` is always authoritative. Your A.I. app loads the live list each time it connects, and each person is offered only the tools an admin switched on for them that the account's plan includes.
 
-More than 680 tools: 194 read and 487 that change data.
+More than 690 tools: 196 read and 500 that change data.
 
 Kind: **Read** finds or reads something and changes nothing. **Changes data** creates, updates, sends or removes something in your account. **Changes data, asks first** means the person is asked to confirm in the app before the tool acts.
 
@@ -16,11 +16,11 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Deals](#deals) (33)
 - [Projects and tasks](#projects-and-tasks) (54)
 - [Time tracking](#time-tracking) (22)
-- [Invoicing and payments](#invoicing-and-payments) (112)
+- [Invoicing and payments](#invoicing-and-payments) (116)
 - [Accounting](#accounting) (16)
 - [Expenses](#expenses) (13)
 - [Documents and signatures](#documents-and-signatures) (26)
-- [Support](#support) (19)
+- [Support](#support) (21)
 - [Marketing](#marketing) (56)
 - [Forms](#forms) (30)
 - [Checklists and flows](#checklists-and-flows) (45)
@@ -32,7 +32,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Skills](#skills) (2)
 - [Silos](#silos) (2)
 - [Appointments and reminders](#appointments-and-reminders) (10)
-- [Messaging](#messaging) (6)
+- [Messaging](#messaging) (13)
 - [Branding](#branding) (1)
 - [Portal pages and dashboards](#portal-pages-and-dashboards) (21)
 - [Websites](#websites) (14)
@@ -43,6 +43,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 - [Community](#community) (1)
 - [Watches](#watches) (2)
 - [Account settings](#account-settings) (12)
+- [Other](#other) (2)
 
 ## CRM
 
@@ -142,7 +143,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `update_deal` | Update Deal | Edit a deal's title, description, value, close date, contact, followers or win chance, or move it to another pipeline. | Changes data |
 | `update_deal_generator` | Update Deal Generator | Change a deal generator's titles, value, stage in its pipeline, category, due date, followers or WORLDs. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. | Changes data |
 | `update_deal_note` | Update Deal Note | Change the words of a note on a deal, as the note's Edit on the deal does. Who may read it is not touched. | Changes data |
-| `update_pipeline` | Update Pipeline | Rename a pipeline, change its description or currency, or add, rename, reorder or remove stages or set their likelihood. | Changes data |
+| `update_pipeline` | Update Pipeline | Rename a pipeline, change its description or currency, or add, rename, reorder or remove stages or set their likelihood. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images. | Changes data |
 
 ## Projects and tasks
 
@@ -173,7 +174,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `find_project` | Find Projects | Find or list visible projects by name, oldest or newest first. Results include project IDs. | Read |
 | `find_project_generator` | Find Project Generators | Find or list Project Generators by their name or the project name each gives, with whether it still needs setup. | Read |
 | `find_task` | Find Tasks | Find or list visible tasks by title or project, oldest or newest first. Results include task IDs. | Read |
-| `find_work_request` | Find Work Requests | Find clients' work requests by name, client, status or day they came in, newest or oldest first: what awaits triage. | Read |
+| `find_work_request` | Find Work Requests | Find clients' work requests by name, client, status or day they came in, newest or oldest first: what waits for triage. | Read |
 | `link_task_start_date` | Link Task Start Date | Retiring on 2027-03-08. Link a task's Start Date to the Due Date of another task in its project, with days of lag after it, or before. | Changes data |
 | `link_task_to_contact_or_company` | Link Task to Contact or Company | Link a task to a CRM contact or company: its title gains "RE:" and their name, and it leaves its project. | Changes data |
 | `make_tasks_from_messages` | Create Tasks from Talk Messages | Turn chosen messages of a project's Talk topic into tasks, as its work panel does; the assignee is told. | Changes data |
@@ -241,6 +242,8 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `approve_estimate` | Approve Estimate | Record a client's acceptance of an open estimate; emails its owner, runs item automations, converts if set to. | Changes data |
 | `archive_estimate` | Archive Estimate | Archive one or more estimates, moving them off the Estimates list with their status kept; they can be restored. | Changes data |
 | `archive_invoice` | Archive Invoice | Archive one or more invoices, moving them off the Invoices list with their status kept; they can be restored. | Changes data |
+| `archive_proposal` | Archive Proposal | Archive one or more proposals, moving them off the Proposals list with their status kept; they can be restored. | Changes data |
+| `archive_proposal_generator` | Archive Proposal Generator | Archive Proposal Generators: Forms and Automations using an active one stop creating proposals until it is restored. | Changes data |
 | `cancel_subscription` | Cancel Subscription | Cancel one or more subscriptions for good: it can email clients, fire the webhook, end paid and course access. | Changes data |
 | `convert_estimate_to_invoice` | Convert Estimate to Invoice | Turn an approved estimate into an open, numbered invoice; emails the client only if the estimate is set to. | Changes data |
 | `create_accumulating_generator` | Create Accumulating Invoice Generator | Create an accumulating invoice generator: repeat rule, lines, billing options, applied or direct. Issues nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. The answer gives in tax_saved the taxes stored on it, by name and rate: document_taxes charge all of it, tax_applied one line. A 0% tax, such as a reverse charge, is still a tax. Without direct, a client's own default tax can replace it when the generator is applied. When the default taxes of those it invoices differ, the answer says in taxes_differ which tax, if any, all of them are charged. | Changes data |
@@ -322,6 +325,8 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `reset_proposal` | Reset Expired Proposal | May email the client: resets an expired proposal with a new valid-until date, back to a draft or reopened and emailed. | Changes data |
 | `restore_estimate` | Restore Archived Estimate | Bring archived estimates back to the Estimates list, each in the status it had or Open when none was kept. | Changes data |
 | `restore_invoice` | Restore Archived Invoice | Bring archived invoices back to the Invoices list, each in the status it had or the one its payments imply. | Changes data |
+| `restore_proposal` | Restore Archived Proposal | Restore archived proposals to the Proposals list, each in the status it had or Draft when none was kept. | Changes data |
+| `restore_proposal_generator` | Restore Archived Proposal Generator | Restore archived Proposal Generators to the status each had; Forms and Automations can then use the active ones. | Changes data |
 | `reverse_balance_entry` | Undo Balance Entry | Reverse one entry on a client's balance (credit, hours, sessions), once, with a note the client sees. | Changes data |
 | `revoke_sales_room` | Revoke Sales Room | Revoke a prospect's Sales Room link so it stops working; it can be reactivated later. | Changes data |
 | `save_proposal_as_template` | Save Proposal as Template | Save a proposal as a template: its pages become a new published proposal template, named as the proposal unless titled. | Changes data |
@@ -330,14 +335,14 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `send_proposal` | Send Proposal | Emails the client: opens a draft proposal for its recipients and emails each of them, unless told not to. | Changes data |
 | `set_invoice_late_fee_exemption` | Set Invoice Late Fee Exemption | Stop late fees on an open or partially paid invoice (exempt true), or resume them (exempt false). | Changes data |
 | `set_recurring_generator_status` | Set Recurring Invoice Generator Status | Pause, resume, archive or restore Recurring or Accumulating Invoice Generators; resuming today bills, may charge a card. This tool may create an invoice, charge the client's saved card and email the client; its result's consequences lists every invoice, charge and email that actually happened, and nothing else did. | Changes data |
-| `update_document_tax_details` | Update Document Tax Details | Change or put back a legal detail, the client VAT number or the supply date that one invoice or estimate prints. | Changes data |
+| `update_document_tax_details` | Update Document Tax Details | Set an invoice or estimate's supply date; change its legal details or client VAT number, or put those back as they were. | Changes data |
 | `update_estimate` | Update Draft Estimate | Change a draft estimate's title, due date, client Note, lines, discount, taxes, currency, terms or Custom Fields. | Changes data |
 | `update_estimate_generator` | Update On-Demand Estimate Generator | Change an On-Demand Estimate Generator as its editor saves it. It emails nobody. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. | Changes data |
 | `update_invoice_draft` | Update Draft Invoice | Edit a draft's details, lines, sales accounts, tax, reverse charge, Custom Fields; schedule/end its send; make it recur. | Changes data |
 | `update_invoice_generator` | Update On-Demand Invoice Generator | Change an On-Demand Invoice Generator, sales accounts of its lines included. It issues, emails and charges nothing. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. | Changes data |
 | `update_invoice_settings` | Update Invoice Settings | Change Invoice Settings: currency, numbering, tax, reminders, late fees, terms, notifications and discounts. | Changes data |
 | `update_item` | Update Item | Change an item, expense item or tax (by kind): fields, price, rate, discount; only what you name. Invoiced prices stay. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images. | Changes data |
-| `update_proposal` | Update Draft Proposal | Change a draft proposal's title, valid-until date, recipients, value or reminder emails, as its editor does. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
+| `update_proposal` | Update Draft Proposal | Change a draft proposal's title, due date (valid until), recipients, value or reminder emails, as its editor does. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
 | `update_proposal_content` | Update Content Library Page | Change the title, description or content of a page in the proposals Content Library. | Changes data |
 | `update_proposal_generator` | Update Proposal Generator | Change a Proposal Generator as its edit screen saves it: title, value and options, WORLDs, switches, draft or Open. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. | Changes data |
 | `update_proposal_template` | Update Proposal Template | Change a proposal template's title, which saves and publishes it, and the title or content of its pages. | Changes data |
@@ -432,14 +437,16 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `open_ticket` | Create Support Ticket | Start a new support conversation (ticket) for a client; the client is emailed that a ticket was opened for them. | Changes data |
 | `read_ticket` | Get Support Ticket Details | Read one support conversation: who holds it, who it is for, and the whole thread of what was said, staff-only notes too. | Read |
 | `release_held_mail` | Release Held Mail | Release held mail into Support as if it just arrived, skipping the spam check; its sender may get the auto-reply. | Changes data |
-| `reply_to_ticket` | Reply to Support Ticket | Answer a support conversation; the client is emailed the reply and reads it in their portal. | Changes data |
+| `reply_to_ticket` | Reply to Support Ticket | Answer a support conversation, now or at a later time; the client is emailed the reply and reads it in their portal. | Changes data |
 | `set_ticket_inbox` | Set Support Ticket Inbox | Move a support conversation to an inbox such as Billing, or add or remove one inbox on it; an inbox is not a tag. | Changes data |
 | `set_ticket_priority` | Set Support Ticket Priority | Retiring on 2027-03-08. Set a support conversation's priority to one of the account's own, such as High, Normal or Low. | Changes data |
 | `set_ticket_status` | Set Support Ticket Status | Retiring on 2027-03-08. Close, reopen or set a support conversation's status, such as Active or Pending; deleting is never a status. | Changes data |
+| `snooze_ticket` | Set Support Ticket Snoozed | Snooze support tickets for the whole team until a time the menu offers; their status stays and nobody is notified. | Changes data |
 | `start_ticket_customer_change` | Start Ticket Customer Change | Start to move a support conversation to a different customer; a second step confirms the move. | Changes data |
 | `tag_ticket` | Tag Support Ticket | Retiring on 2027-03-08. Add or remove one of the account's own tags on a support conversation; a tag is never created. | Changes data |
 | `update_ticket` | Update Support Ticket | Change a support conversation's status, priority or tags; only what you name changes. | Changes data |
 | `update_ticket_note` | Update Support Ticket Note | Fix a typo or other words in a staff-only note on a support conversation; only a note the person or their Agent wrote. | Changes data |
+| `wake_ticket` | Reopen Snoozed Support Ticket | Wake, or unsnooze, support tickets now, back in the team's lists; ends only the snooze, never changes the status. | Changes data |
 
 ## Marketing
 
@@ -468,7 +475,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `describe_target_audience` | Preview Target Audience | Read who and where a sentence describes; a new sentence uses a little A.I. allowance, once. Saves no description. | Changes data |
 | `estimate_target_audience_search` | Preview Target Audience Search | Say how many businesses a Target Audience search researches and how much A.I. allowance it uses. Spends nothing. | Read |
 | `export_audience` | Get Audience File | Get an audience's subscriber CSV (first and last name, email; unsubscribed too), linked for the asker alone, for a day. | Read |
-| `find_audience` | Find Audiences | Find or list audiences by name, creator, source or what their drips count from, with IDs and subscriber counts. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Read |
+| `find_audience` | Find Audiences | Find or list audiences by name, who created them, source or what drips count from, with IDs and subscriber counts. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Read |
 | `find_automation_email` | Find Automation Emails | Find or list saved automation emails for individual contacts by title or status. Results include their ids. | Read |
 | `find_campaign` | Find Campaigns | Find or list marketing campaigns by title or subject, status, or when changed, sent or scheduled. Results include IDs. | Read |
 | `find_drip_sequence` | Find Drip Sequences | Find or list drip sequences by title, the account's own or system ones to copy, with their IDs and step counts. | Read |
@@ -666,7 +673,7 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `end_time_off` | Cancel or End Time Off | Cancel or take back a time off request already sent, or end leave under way early, giving back the days not taken. | Changes data |
 | `export_approved_leave` | Get Approved Leave File | Get everyone's approved leave in a range of dates as a payroll CSV that only the person asking can open. | Read |
 | `find_time_off_requests` | Find Time Off Requests | Find time off requests waiting for an answer or answered, read one, or see who is out or off through next week. | Read |
-| `read_time_off` | Read Time Off | Read vacation and sick leave balances, how many days are left, past leave, or how many days a leave would use. | Read |
+| `read_time_off` | Read Time Off | Read vacation and sick leave balances, days left, what time off was asked for, or how many days a leave would use. | Read |
 | `read_time_off_settings` | Read Time Off Settings | Read which leave types and company holidays are set up, days a year, who has no supervisor, or whom new rules affect. | Read |
 | `remove_leave_type` | Remove Leave Type | Remove a leave type nobody has used for good, or retire a used one: no new requests or earning, its history kept. | Changes data |
 | `suggest_time_off_setup` | Preview Time Off Setup | Draft a Time Off setup from leave rules or a policy in plain words; saves nothing and uses A.I. allowance. | Changes data |
@@ -705,12 +712,19 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 
 | Name | Title | What it does | Kind |
 |---|---|---|---|
+| `cancel_scheduled_messages` | Cancel Scheduled Messages | Cancel the person's own messages waiting to go out, up to 100 at once; their words are kept. | Changes data |
+| `delete_held_message` | Delete Held Message | Delete one of the person's own held Secure Messages, texts or ticket replies for good. | Changes data |
+| `find_scheduled_messages` | Find Scheduled Messages | List the person's own messages waiting to go out or held, soonest first, or read one of them in full. | Read |
 | `find_text_thread` | Find Text Conversations | Find or list text conversations by a contact's name or number, or only unread or snoozed ones, as the text inbox does. | Read |
 | `link_text_number_to_contact` | Link Text Number to Contact | Link an unknown number's text conversations to a contact, as Link to Contact in the text inbox does. | Changes data |
+| `read_secure_message` | Read Secure Message | Read one Secure Messages conversation, newest message first, marking nothing read and sending no receipt. | Read |
 | `read_text_thread` | Get Text Conversation Details | Read one text message conversation, newest texts first, with texts waiting to send or refused and why. | Read |
 | `record_text_consent` | Record Text Consent | Record that a contact agreed to text messages or opted out of them, and how they said so. | Changes data |
 | `search_messages` | Find Messages | Search Secure Messages, Talk and SMS for any word, name, email, phone or file name, as the Unified Inbox search does. | Read |
-| `send_text` | Send Text Message | Send a text message into a text inbox conversation; the account pays for the text. | Changes data |
+| `send_scheduled_messages_now` | Send Scheduled Messages Now | Send the person's own waiting or held scheduled messages now, up to 100 at once. | Changes data |
+| `send_secure_message` | Send Secure Message | Send a Secure Message, new or a reply in a conversation, now or later; its people get it by email too. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
+| `send_text` | Send Text Message | Send a text message into a text inbox conversation, now or at a later time; the account pays for the text. | Changes data |
+| `update_scheduled_message` | Update Scheduled Message | Correct or move one of the person's own waiting or held messages; what is left out stays as it was. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. | Changes data |
 
 ## Branding
 
@@ -842,13 +856,13 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `set_talk_decision_agreement` | Set Talk Decision Agreement | Make the person asking agree with a Team Talk decision, or stop agreeing; never anyone else, never its recorder. | Changes data |
 | `set_talk_topic_status` | Set Talk Topic Status | Retiring on 2027-03-08. Move one or several Talk topics of a named project to one of the room's statuses, as the bulk bar does; never Snoozed. | Changes data |
 | `set_talk_topic_type` | Set Talk Topic Type | Retiring on 2027-03-08. Give one Talk topic of a named project one of the room's types, as its header does. | Changes data |
-| `snooze_talk_topic` | Set Talk Topic Snoozed | Snooze a Team Talk or Client Talk topic for the whole team until a time the menu offers now; nobody is notified. | Changes data |
+| `snooze_talk_topic` | Set Talk Topic Snoozed | Snooze Team Talk topics or one Client Talk topic for the whole team until a time the menu offers; nobody is notified. | Changes data |
 | `start_talk_topic` | Start Talk Topic | Open, or post, a new Team Talk or Client Talk topic, a conversation in a named project, with its name and first message. | Changes data |
 | `tag_talk_topics` | Tag Talk Topics | Retiring on 2027-03-08. Add or remove the room's own tags on one or several Talk topics of a named project; a tag is never created. | Changes data |
 | `unlink_topic_record` | Unlink Talk Topic Record | Unlink, or remove, a linked task, file or invoice from a Talk topic of a named project; the record stays. | Changes data |
 | `update_talk_topic` | Update Talk Topic | Change one Talk topic's title or type; only what you name changes. | Changes data |
 | `update_talk_topics` | Update Talk Topics | Change one or more Talk topics' status or tags, or pin or follow them for the person; only what you name changes. | Changes data |
-| `wake_talk_topic` | Reopen Snoozed Talk Topic | Wake, or unsnooze, a Team Talk or Client Talk topic now, back to Open in the whole team's lists; nobody is notified. | Changes data |
+| `wake_talk_topic` | Reopen Snoozed Talk Topic | Wake, or unsnooze, Team Talk topics or one Client Talk topic now, back to Open in the team's lists; nobody is notified. | Changes data |
 
 ## Community
 
@@ -879,3 +893,10 @@ Kind: **Read** finds or reads something and changes nothing. **Changes data** cr
 | `set_live_support_sessions_staff` | Set Live Support Sessions Staff | Choose the up to 2 staff members who share the Live Support Sessions with the Super Admin, replacing the current choice. | Changes data |
 | `update_company_info` | Update Company Info | Change the account's Company Info: set Business Country, address, legal details, logo, 24-hour clock, time zone, dates. | Changes data |
 | `update_sign_in_rules` | Update Sign-in Rules | Change password rules (characters, numbers), require two-factor (2FA) of staff or clients, hide the Integrations menu. | Changes data |
+
+## Other
+
+| Name | Title | What it does | Kind |
+|---|---|---|---|
+| `snooze_conversation` | Set Conversations Snoozed | Snooze Secure Messages or text conversations until a time their screen offers now; nobody is notified. | Changes data |
+| `wake_conversation` | Reopen Snoozed Conversations | Wake, or unsnooze, Secure Messages or text conversations now, back in their lists; nobody is notified. | Changes data |

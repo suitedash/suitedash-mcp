@@ -512,6 +512,30 @@
       }
     },
     {
+      "name": "archive_proposal",
+      "title": "Archive Proposal",
+      "description": "Archive one or more proposals, moving them off the Proposals list with their status kept; they can be restored.",
+      "annotations": {
+        "title": "Archive Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "archive_proposal_generator",
+      "title": "Archive Proposal Generator",
+      "description": "Archive Proposal Generators: Forms and Automations using an active one stop creating proposals until it is restored.",
+      "annotations": {
+        "title": "Archive Proposal Generator",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "archive_quiz",
       "title": "Archive Quiz",
       "description": "Archive a quiz; one an active course still needs is refused, naming the course. The confirmation names the quiz.",
@@ -725,6 +749,18 @@
         "destructiveHint": true,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "cancel_scheduled_messages",
+      "title": "Cancel Scheduled Messages",
+      "description": "Cancel the person's own messages waiting to go out, up to 100 at once; their words are kept.",
+      "annotations": {
+        "title": "Cancel Scheduled Messages",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -2300,6 +2336,18 @@
       }
     },
     {
+      "name": "delete_held_message",
+      "title": "Delete Held Message",
+      "description": "Delete one of the person's own held Secure Messages, texts or ticket replies for good.",
+      "annotations": {
+        "title": "Delete Held Message",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "delete_invoice",
       "title": "Delete Invoice",
       "description": "Delete an invoice of any status as the list's Delete does, its Xero answer included; with ids, as its bulk Delete.",
@@ -3154,7 +3202,7 @@
     {
       "name": "find_audience",
       "title": "Find Audiences",
-      "description": "Find or list audiences by name, creator, source or what their drips count from, with IDs and subscriber counts. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "description": "Find or list audiences by name, who created them, source or what drips count from, with IDs and subscriber counts. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
       "annotations": {
         "title": "Find Audiences",
         "readOnlyHint": true,
@@ -3860,6 +3908,18 @@
       }
     },
     {
+      "name": "find_scheduled_messages",
+      "title": "Find Scheduled Messages",
+      "description": "List the person's own messages waiting to go out or held, soonest first, or read one of them in full.",
+      "annotations": {
+        "title": "Find Scheduled Messages",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "find_schedules",
       "title": "Find Schedules",
       "description": "Find or list Schedules by name, type, kind or created date, with IDs, people counts and which are paused.",
@@ -4042,7 +4102,7 @@
     {
       "name": "find_work_request",
       "title": "Find Work Requests",
-      "description": "Find clients' work requests by name, client, status or day they came in, newest or oldest first: what awaits triage.",
+      "description": "Find clients' work requests by name, client, status or day they came in, newest or oldest first: what waits for triage.",
       "annotations": {
         "title": "Find Work Requests",
         "readOnlyHint": true,
@@ -5264,6 +5324,18 @@
       }
     },
     {
+      "name": "read_secure_message",
+      "title": "Read Secure Message",
+      "description": "Read one Secure Messages conversation, newest message first, marking nothing read and sending no receipt.",
+      "annotations": {
+        "title": "Read Secure Message",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "read_start_page",
       "title": "Get Start Page",
       "description": "Read who starts on a portal page: contacts, staff, Circles and Teams. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
@@ -5362,7 +5434,7 @@
     {
       "name": "read_time_off",
       "title": "Read Time Off",
-      "description": "Read vacation and sick leave balances, how many days are left, past leave, or how many days a leave would use.",
+      "description": "Read vacation and sick leave balances, days left, what time off was asked for, or how many days a leave would use.",
       "annotations": {
         "title": "Read Time Off",
         "readOnlyHint": true,
@@ -5878,7 +5950,7 @@
     {
       "name": "reply_to_ticket",
       "title": "Reply to Support Ticket",
-      "description": "Answer a support conversation; the client is emailed the reply and reads it in their portal.",
+      "description": "Answer a support conversation, now or at a later time; the client is emailed the reply and reads it in their portal.",
       "annotations": {
         "title": "Reply to Support Ticket",
         "readOnlyHint": false,
@@ -6053,6 +6125,30 @@
         "destructiveHint": false,
         "idempotentHint": true,
         "openWorldHint": true
+      }
+    },
+    {
+      "name": "restore_proposal",
+      "title": "Restore Archived Proposal",
+      "description": "Restore archived proposals to the Proposals list, each in the status it had or Draft when none was kept.",
+      "annotations": {
+        "title": "Restore Archived Proposal",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "restore_proposal_generator",
+      "title": "Restore Archived Proposal Generator",
+      "description": "Restore archived Proposal Generators to the status each had; Forms and Automations can then use the active ones.",
+      "annotations": {
+        "title": "Restore Archived Proposal Generator",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -6596,6 +6692,30 @@
       }
     },
     {
+      "name": "send_scheduled_messages_now",
+      "title": "Send Scheduled Messages Now",
+      "description": "Send the person's own waiting or held scheduled messages now, up to 100 at once.",
+      "annotations": {
+        "title": "Send Scheduled Messages Now",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "send_secure_message",
+      "title": "Send Secure Message",
+      "description": "Send a Secure Message, new or a reply in a conversation, now or later; its people get it by email too. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "annotations": {
+        "title": "Send Secure Message",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
       "name": "send_test_review_request",
       "title": "Send Test Review Request",
       "description": "Email the person asking a test of the review request clients get, to their own address only.",
@@ -6610,7 +6730,7 @@
     {
       "name": "send_text",
       "title": "Send Text Message",
-      "description": "Send a text message into a text inbox conversation; the account pays for the text.",
+      "description": "Send a text message into a text inbox conversation, now or at a later time; the account pays for the text.",
       "annotations": {
         "title": "Send Text Message",
         "readOnlyHint": false,
@@ -7004,11 +7124,35 @@
       }
     },
     {
+      "name": "snooze_conversation",
+      "title": "Set Conversations Snoozed",
+      "description": "Snooze Secure Messages or text conversations until a time their screen offers now; nobody is notified.",
+      "annotations": {
+        "title": "Set Conversations Snoozed",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "snooze_talk_topic",
       "title": "Set Talk Topic Snoozed",
-      "description": "Snooze a Team Talk or Client Talk topic for the whole team until a time the menu offers now; nobody is notified.",
+      "description": "Snooze Team Talk topics or one Client Talk topic for the whole team until a time the menu offers; nobody is notified.",
       "annotations": {
         "title": "Set Talk Topic Snoozed",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "snooze_ticket",
+      "title": "Set Support Ticket Snoozed",
+      "description": "Snooze support tickets for the whole team until a time the menu offers; their status stays and nobody is notified.",
+      "annotations": {
+        "title": "Set Support Ticket Snoozed",
         "readOnlyHint": false,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -7450,7 +7594,7 @@
     {
       "name": "update_document_tax_details",
       "title": "Update Document Tax Details",
-      "description": "Change or put back a legal detail, the client VAT number or the supply date that one invoice or estimate prints.",
+      "description": "Set an invoice or estimate's supply date; change its legal details or client VAT number, or put those back as they were.",
       "annotations": {
         "title": "Update Document Tax Details",
         "readOnlyHint": false,
@@ -7726,7 +7870,7 @@
     {
       "name": "update_pipeline",
       "title": "Update Pipeline",
-      "description": "Rename a pipeline, change its description or currency, or add, rename, reorder or remove stages or set their likelihood.",
+      "description": "Rename a pipeline, change its description or currency, or add, rename, reorder or remove stages or set their likelihood. WORLDs divide one account into separate workspaces, such as one per brand or office, and each staff member selects the WORLDs they work in with the WORLDs Switcher. With the WORLDs Power-Up, the WORLDs a staff member works in are one of the things that decide which records they see in their lists, and the account's settings can keep records placed in no WORLD visible. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in. A Skill is an A.I. job the account set up once to reuse, such as choosing between options, writing a message, assessing a field, watching for a moment or making images.",
       "annotations": {
         "title": "Update Pipeline",
         "readOnlyHint": false,
@@ -7774,7 +7918,7 @@
     {
       "name": "update_proposal",
       "title": "Update Draft Proposal",
-      "description": "Change a draft proposal's title, valid-until date, recipients, value or reminder emails, as its editor does. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "description": "Change a draft proposal's title, due date (valid until), recipients, value or reminder emails, as its editor does. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
       "annotations": {
         "title": "Update Draft Proposal",
         "readOnlyHint": false,
@@ -7900,6 +8044,18 @@
         "readOnlyHint": false,
         "destructiveHint": true,
         "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "update_scheduled_message",
+      "title": "Update Scheduled Message",
+      "description": "Correct or move one of the person's own waiting or held messages; what is left out stays as it was. A Circle is a named group of the account's clients and prospects, people or companies: the portal pages, menu items, files and communities shared with a Circle show in the portal of each member who signs in.",
+      "annotations": {
+        "title": "Update Scheduled Message",
+        "readOnlyHint": false,
+        "destructiveHint": true,
+        "idempotentHint": false,
         "openWorldHint": true
       }
     },
@@ -8144,11 +8300,35 @@
       }
     },
     {
+      "name": "wake_conversation",
+      "title": "Reopen Snoozed Conversations",
+      "description": "Wake, or unsnooze, Secure Messages or text conversations now, back in their lists; nobody is notified.",
+      "annotations": {
+        "title": "Reopen Snoozed Conversations",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "wake_talk_topic",
       "title": "Reopen Snoozed Talk Topic",
-      "description": "Wake, or unsnooze, a Team Talk or Client Talk topic now, back to Open in the whole team's lists; nobody is notified.",
+      "description": "Wake, or unsnooze, Team Talk topics or one Client Talk topic now, back to Open in the team's lists; nobody is notified.",
       "annotations": {
         "title": "Reopen Snoozed Talk Topic",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "wake_ticket",
+      "title": "Reopen Snoozed Support Ticket",
+      "description": "Wake, or unsnooze, support tickets now, back in the team's lists; ends only the snooze, never changes the status.",
+      "annotations": {
+        "title": "Reopen Snoozed Support Ticket",
         "readOnlyHint": false,
         "destructiveHint": false,
         "idempotentHint": true,
